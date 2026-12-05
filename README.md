@@ -40,16 +40,28 @@ Inspired by [Arena's video on evaluating 3D artifacts](https://www.youtube.com/w
 - Treat mandatory requirements as acceptance gates.
 - Enable iterative improvement and judge calibration.
 
-## Current version: v0.1.0
+## Current version: v0.2.0 (experimental)
 
 The standalone HTML handbook contains 262 glossary entries, live search, 12 paired generation and verification prompt examples, source timestamps and a structured judge response contract. Open index.html in any modern browser; no dependencies or build step are required.
+
+## Evaluation laboratory
+
+[Open the interactive defect laboratory](https://az9713.github.io/3dael/lab.html).
+
+The lab covers all twelve dimensions using controlled WebGL scenes, randomized A/B examples, orbit and zoom controls, explicit acceptance criteria, trial scoring and JSON export. The performance case is an intentionally shared frame-pacing demonstration, not an independently attributable A/B benchmark. The examples are teaching fixtures, not validated ground truth for general aesthetic quality. Three.js is loaded from a pinned public CDN; no analytics are used.
+
+- [Artifact specification schema](specifications/artifact.schema.json): machine-readable criteria, evidence types and mandatory gates.
+- [Example specification](examples/product-viewer.json): product viewer acceptance contract.
+- [Independent verifier instructions](judges/independent-verifier.md): evidence-based verdicts, defect reporting and calibration.
+
+The browser laboratory requires WebGL and access to the CDN. Browser execution has not yet been verified.
 
 ## Roadmap
 
 | Version | Planned milestone |
 | --- | --- |
 | v0.1 | Vocabulary handbook |
-| v0.2 | Illustrated interactive visual dictionary |
+| v0.2 | Interactive defect laboratory (experimental; initial implementation) |
 | v0.3 | Defect and anti-pattern ontology |
 | v0.4 | Machine-readable specification language |
 | v0.5 | Generator and verifier agent skills |
@@ -65,7 +77,7 @@ Human intent → specification → generation → independent verification → e
 
 ## Publication
 
-This repository is designed for static GitHub Pages hosting from the root of the main branch. The site uses no external assets or analytics.
+This repository is designed for static GitHub Pages hosting from the root of the main branch. The handbook uses no external assets or analytics. The laboratory loads a pinned Three.js module from a public CDN.
 
 ## Status and contributions
 
