@@ -1,0 +1,72 @@
+# 3DAEL — 3D Artifact Evaluation Language
+
+**A shared language for specifying, generating, evaluating and systematically improving AI-generated 3D artifacts.**
+
+[Interactive vocabulary handbook](index.html)
+
+## Motivation
+
+AI can generate sophisticated 3D environments, interactive simulations, games and product visualizations. Vague descriptions such as "make it realistic" or "make it beautiful" are difficult to translate into verifiable acceptance criteria. 3DAEL aims to bridge human intent, generation prompts and independent verification using precise domain vocabulary, observable evidence and reproducible tests.
+
+## Inspiration
+
+Inspired by [Arena's video on evaluating 3D artifacts](https://www.youtube.com/watch?v=cL0yhatsxs8). Arena describes a random sample of 600 3D battles reviewed by three AI judges using prompts, screenshots, automated browser checks and recorded votes. Among sampled battles with a winner, visual fidelity was cited in 47%, cohesive art direction in 38%, and UI/HUD/onboarding in 35%. Reasons required agreement from at least two judges and could overlap. These are inferred explanations of preferences, not causal evidence or scoring weights.
+
+3DAEL is an independent project, not affiliated with Arena. Its expanded taxonomy is a proposed working framework, not an official Arena rubric.
+
+## The 12 dimensions
+
+1. Geometry
+2. Materials
+3. Lighting
+4. Composition
+5. Art direction
+6. Spatial coherence
+7. Animation
+8. Physical fidelity
+9. Interactivity
+10. UI and UX
+11. Performance
+12. Prompt adherence
+
+## Design principles
+
+- Replace vague adjectives with precise diagnostic language.
+- Translate intent into observable acceptance criteria.
+- Separate generation from independent verification.
+- Require evidence; distinguish observations from inferred causes.
+- Separate visual plausibility from mathematical and physical accuracy.
+- Adapt quality requirements to the artifact category.
+- Treat mandatory requirements as acceptance gates.
+- Enable iterative improvement and judge calibration.
+
+## Current version: v0.1.0
+
+The standalone HTML handbook contains 262 glossary entries, live search, 12 paired generation and verification prompt examples, source timestamps and a structured judge response contract. Open index.html in any modern browser; no dependencies or build step are required.
+
+## Roadmap
+
+| Version | Planned milestone |
+| --- | --- |
+| v0.1 | Vocabulary handbook |
+| v0.2 | Illustrated interactive visual dictionary |
+| v0.3 | Defect and anti-pattern ontology |
+| v0.4 | Machine-readable specification language |
+| v0.5 | Generator and verifier agent skills |
+| v0.6 | Benchmark corpus and calibrated rubrics |
+| v0.7 | Automated browser verification harness |
+| v0.8 | Independent multi-model judging ensemble |
+| v0.9 | Recursive artifact improvement |
+| v1.0 | Integrated 3DAEL framework |
+
+## Architecture
+
+Human intent → specification → generation → independent verification → evidence-based corrective feedback → acceptance or iteration.
+
+## Publication
+
+This repository is designed for static GitHub Pages hosting from the root of the main branch. The site uses no external assets or analytics.
+
+## Status and contributions
+
+Early-stage research and educational project. The vocabulary is intentionally extensible; proposed metrics and thresholds must be calibrated against representative artifacts. Contributions should include clear definitions, reproducible examples and evidence-backed acceptance criteria. No license has yet been selected.
