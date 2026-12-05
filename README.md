@@ -58,7 +58,7 @@ The browser laboratory requires WebGL and access to the CDN. It was loaded and c
 
 ## v0.3 mutation harness (experimental)
 
-The harness measures how large a defect must be before a judge detects it. It injects graded defects into running Three.js scenes, captures screenshots, and runs a blind judge. First run: 10 scenes, 4 defect types, 5 magnitudes, 1 judge, 400 trials. [Results and limits](results/README.md).
+The harness measures how large a defect must be before a judge detects it. It injects graded defects into running Three.js scenes, captures screenshots, and runs a blind judge. First run: 10 scenes, 4 defect types, 5 magnitudes, 1 judge, 400 trials. [Results and limits](results/README.md). [Trial design](docs/trial-design.md) explains how many judge calls a threshold needs, and the adaptive methods planned for v0.5.
 
 ```
 python harness/run.py      # capture evidence/ (Playwright + Chromium)
