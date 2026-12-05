@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Product viewer: desk lamp</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#101820;font:14px system-ui;color:#e2e8f0}canvas{display:block}</style></head>
+<body><script type="module">
+// 3DAEL v0.3 corpus fixture: Product viewer: desk lamp. Written by Claude as a test artifact. Subject group is tagged userData.subject.
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js';
+const renderer=new THREE.WebGLRenderer({antialias:true});renderer.setPixelRatio(1);renderer.setSize(innerWidth,innerHeight);
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;document.body.appendChild(renderer.domElement);
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x1b2633);
+const camera=new THREE.PerspectiveCamera(40,innerWidth/innerHeight,.1,100);camera.position.set(2.2,1.7,2.6);camera.lookAt(0,.7,0);
+scene.add(new THREE.HemisphereLight(0xdde8ff,0x40362c,1.2));
+const sun=new THREE.DirectionalLight(0xffffff,2.6);sun.position.set(4,8,5);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
+Object.assign(sun.shadow.camera,{left:-5,right:5,top:5,bottom:-5});sun.shadow.bias=-.0005;scene.add(sun);
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(40,40),new THREE.MeshStandardMaterial({color:0x3b4a5c,roughness:.95}));
+floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
+const std=(c,r=.5,mt=0)=>new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:mt});
+const mesh=(g,m,x=0,y=0,z=0)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;return o};
+const subject=new THREE.Group();subject.name='lamp';subject.userData.subject=true;scene.add(subject);
+
+const m=std(0xd9d2c3,.55);subject.add(mesh(new THREE.CylinderGeometry(.35,.4,.08,40),m,0,.04,0));
+subject.add(mesh(new THREE.CylinderGeometry(.035,.035,1.2,16),std(0x777777,.4,.7),0,.64,0));
+const sh=mesh(new THREE.ConeGeometry(.35,.4,40,1,true),new THREE.MeshStandardMaterial({color:0xc8553d,roughness:.5,side:THREE.DoubleSide}),0,1.38,0);subject.add(sh);
+subject.add(new THREE.Mesh(new THREE.SphereGeometry(.08,16,12),new THREE.MeshStandardMaterial({emissive:0xfff2c0,emissiveIntensity:2})).translateY(1.22));
+const clock=new THREE.Clock();
+renderer.setAnimationLoop(()=>{const t=clock.getElapsedTime();subject.rotation.y=t*.25;renderer.render(scene,camera);});
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
+</script></body></html>

@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Simulation: meshing gears</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#101820;font:14px system-ui;color:#e2e8f0}canvas{display:block}</style></head>
+<body><script type="module">
+// 3DAEL v0.3 corpus fixture: Simulation: meshing gears. Written by Claude as a test artifact. Subject group is tagged userData.subject.
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js';
+const renderer=new THREE.WebGLRenderer({antialias:true});renderer.setPixelRatio(1);renderer.setSize(innerWidth,innerHeight);
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;document.body.appendChild(renderer.domElement);
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x1b2633);
+const camera=new THREE.PerspectiveCamera(40,innerWidth/innerHeight,.1,100);camera.position.set(0,2.2,2.4);camera.lookAt(0,.2,0);
+scene.add(new THREE.HemisphereLight(0xdde8ff,0x40362c,1.2));
+const sun=new THREE.DirectionalLight(0xffffff,2.6);sun.position.set(4,8,5);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
+Object.assign(sun.shadow.camera,{left:-5,right:5,top:5,bottom:-5});sun.shadow.bias=-.0005;scene.add(sun);
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(40,40),new THREE.MeshStandardMaterial({color:0x3b4a5c,roughness:.95}));
+floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
+const std=(c,r=.5,mt=0)=>new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:mt});
+const mesh=(g,m,x=0,y=0,z=0)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;return o};
+const subject=new THREE.Group();subject.name='gears';subject.userData.subject=true;scene.add(subject);
+
+subject.add(mesh(new THREE.BoxGeometry(2.1,.15,1.1),std(0x4a4f57,.7),0,.075,0));
+const gear=(c)=>{const g=new THREE.Group(),m=std(c,.45,.5);g.add(mesh(new THREE.CylinderGeometry(.42,.42,.15,40),m));for(let i=0;i<12;i++){const tth=mesh(new THREE.BoxGeometry(.1,.15,.12),m);tth.position.set(Math.cos(i*Math.PI/6)*.46,0,Math.sin(i*Math.PI/6)*.46);tth.rotation.y=-i*Math.PI/6;g.add(tth)}return g};
+const g1=gear(0xb87333),g2=gear(0x9aa3ad);g1.position.set(-.48,.225,0);g2.position.set(.48,.225,0);subject.add(g1,g2);
+const clock=new THREE.Clock();
+renderer.setAnimationLoop(()=>{const t=clock.getElapsedTime();g1.rotation.y=t*.8;g2.rotation.y=-t*.8+.26;renderer.render(scene,camera);});
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
+</script></body></html>

@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Game: idle character with HUD</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#101820;font:14px system-ui;color:#e2e8f0}canvas{display:block}#hud{position:fixed;left:16px;top:12px;font-weight:600;letter-spacing:.04em}</style></head>
+<body><div id="hud">SCORE 0 &middot; Press SPACE to start</div><script type="module">
+// 3DAEL v0.3 corpus fixture: Game: idle character with HUD. Written by Claude as a test artifact. Subject group is tagged userData.subject.
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js';
+const renderer=new THREE.WebGLRenderer({antialias:true});renderer.setPixelRatio(1);renderer.setSize(innerWidth,innerHeight);
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;document.body.appendChild(renderer.domElement);
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x24324a);
+const camera=new THREE.PerspectiveCamera(40,innerWidth/innerHeight,.1,100);camera.position.set(0,1.2,3);camera.lookAt(0,.8,0);
+scene.add(new THREE.HemisphereLight(0xdde8ff,0x40362c,1.2));
+const sun=new THREE.DirectionalLight(0xffffff,2.6);sun.position.set(4,8,5);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
+Object.assign(sun.shadow.camera,{left:-5,right:5,top:5,bottom:-5});sun.shadow.bias=-.0005;scene.add(sun);
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(40,40),new THREE.MeshStandardMaterial({color:0x4f6b3a,roughness:.95}));
+floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
+const std=(c,r=.5,mt=0)=>new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:mt});
+const mesh=(g,m,x=0,y=0,z=0)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;return o};
+const subject=new THREE.Group();subject.name='character';subject.userData.subject=true;scene.add(subject);
+
+const skin=std(0x3c8dde,.55);subject.add(mesh(new THREE.CapsuleGeometry(.3,.7,8,24),skin,0,.65,0));
+subject.add(mesh(new THREE.SphereGeometry(.22,32,16),std(0xf2c79b,.6),0,1.35,0));
+for(const x of[-.08,.08])subject.add(mesh(new THREE.SphereGeometry(.03,12,8),std(0x111111,.3),x,1.4,.2));
+const clock=new THREE.Clock();
+renderer.setAnimationLoop(()=>{const t=clock.getElapsedTime();subject.scale.y=1+.025*Math.sin(t*3);subject.rotation.y=Math.sin(t*.7)*.4;renderer.render(scene,camera);});
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
+</script></body></html>

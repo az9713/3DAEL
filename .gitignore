@@ -1,0 +1,5 @@
+harness/.cache/
+evidence/
+trials/
+__pycache__/
+3DAEL review*.html

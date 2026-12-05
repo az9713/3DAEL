@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Game: toy tank</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#101820;font:14px system-ui;color:#e2e8f0}canvas{display:block}</style></head>
+<body><script type="module">
+// 3DAEL v0.3 corpus fixture: Game: toy tank. Written by Claude as a test artifact. Subject group is tagged userData.subject.
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js';
+const renderer=new THREE.WebGLRenderer({antialias:true});renderer.setPixelRatio(1);renderer.setSize(innerWidth,innerHeight);
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;document.body.appendChild(renderer.domElement);
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x1b2633);
+const camera=new THREE.PerspectiveCamera(40,innerWidth/innerHeight,.1,100);camera.position.set(2.8,2,3.4);camera.lookAt(0,.4,0);
+scene.add(new THREE.HemisphereLight(0xdde8ff,0x40362c,1.2));
+const sun=new THREE.DirectionalLight(0xffffff,2.6);sun.position.set(4,8,5);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
+Object.assign(sun.shadow.camera,{left:-5,right:5,top:5,bottom:-5});sun.shadow.bias=-.0005;scene.add(sun);
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(40,40),new THREE.MeshStandardMaterial({color:0x3b4a5c,roughness:.95}));
+floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
+const std=(c,r=.5,mt=0)=>new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:mt});
+const mesh=(g,m,x=0,y=0,z=0)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;return o};
+const subject=new THREE.Group();subject.name='tank';subject.userData.subject=true;scene.add(subject);
+
+const g=std(0x56704a,.7),dk=std(0x2e2e2e,.85);subject.add(mesh(new THREE.BoxGeometry(1.4,.4,2),g,0,.4,0));
+for(const x of[-.7,.7])subject.add(mesh(new THREE.BoxGeometry(.3,.3,2.1),dk,x,.15,0));
+const turret=new THREE.Group();turret.position.y=.75;subject.add(turret);turret.add(mesh(new THREE.CylinderGeometry(.4,.45,.3,32),g));
+const bar=mesh(new THREE.CylinderGeometry(.06,.06,1.2,16),g,0,0,.7);bar.rotation.x=Math.PI/2;turret.add(bar);
+const clock=new THREE.Clock();
+renderer.setAnimationLoop(()=>{const t=clock.getElapsedTime();turret.rotation.y=Math.sin(t*.8)*.9;renderer.render(scene,camera);});
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
+</script></body></html>

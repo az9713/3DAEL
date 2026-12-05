@@ -1,0 +1,42 @@
+{
+  "version": "0.2",
+  "artifact": {
+    "name": "3DAEL v0.3 corpus (any of the 10 scenes in corpus/)",
+    "category": "other",
+    "environment": "Headless Chromium 960x540, SwiftShader WebGL; screenshots at about 1.5 s and 3.0 s after load"
+  },
+  "criteria": [
+    {
+      "id": "SPA-01",
+      "dimension": "spatial_coherence",
+      "requirement": "The primary subject rests on the floor or its own base: no visible gap between the subject's lowest part and the floor",
+      "test": "Inspect the contact region between the subject and the floor in both screenshots",
+      "evidence": ["screenshot"],
+      "mandatory": true
+    },
+    {
+      "id": "LGT-01",
+      "dimension": "lighting",
+      "requirement": "The primary subject casts a clearly visible shadow on the floor, consistent with the key light, that grounds it",
+      "test": "Inspect the floor around and under the subject for its cast shadow and contact shadow",
+      "evidence": ["screenshot"],
+      "mandatory": true
+    },
+    {
+      "id": "MAT-01",
+      "dimension": "materials",
+      "requirement": "The primary subject's surfaces show broad, soft (satin to matte) highlights; no mirror-like, pin-sharp specular highlights",
+      "test": "Inspect highlight width and sharpness on the subject's surfaces",
+      "evidence": ["screenshot"],
+      "mandatory": true
+    },
+    {
+      "id": "CAM-01",
+      "dimension": "composition",
+      "requirement": "The entire primary subject is visible inside the frame; no part of it is cut off by a frame edge",
+      "test": "Inspect all four frame edges for truncation of the subject in both screenshots",
+      "evidence": ["screenshot"],
+      "mandatory": true
+    }
+  ]
+}
