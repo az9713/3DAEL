@@ -2,7 +2,7 @@
 
 **A shared language for specifying, generating, evaluating and systematically improving AI-generated 3D artifacts.**
 
-[Interactive vocabulary handbook](index.html)
+[Interactive vocabulary handbook — live website](https://az9713.github.io/3dael/)
 
 ## Motivation
 
