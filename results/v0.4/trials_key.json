@@ -1,0 +1,9002 @@
+[
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0000"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0001"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0002"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0003"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0004"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0005"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0006"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0007"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0008"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0009"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0010"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0011"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0012"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0013"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0014"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0015"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0016"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0017"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0018"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0019"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0020"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0021"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0022"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0023"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0024"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0025"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0026"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0027"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0028"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0029"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0030"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0031"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0032"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0033"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0034"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0035"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0036"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0037"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0038"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0039"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0040"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0041"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0042"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0043"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0044"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0045"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0046"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0047"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0048"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0049"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0050"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0051"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0052"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0053"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0054"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0055"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0056"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0057"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0058"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0059"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0060"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0061"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0062"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0063"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0064"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0065"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0066"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0067"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0068"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0069"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0070"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0071"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0072"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0073"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0074"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0075"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0076"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0077"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0078"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0079"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0080"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0081"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0082"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0083"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0084"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0085"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0086"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0087"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0088"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0089"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0090"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0091"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0092"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0093"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0094"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0095"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0096"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0097"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0098"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0099"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0100"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0101"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0102"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0103"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0104"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0105"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0106"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0107"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0108"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0109"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0110"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0111"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0112"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0113"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0114"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0115"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0116"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0117"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0118"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0119"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0120"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0121"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0122"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0123"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0124"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0125"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0126"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0127"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0128"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0129"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0130"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0131"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0132"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0133"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0134"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0135"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0136"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0137"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0138"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0139"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0140"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0141"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0142"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0143"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0144"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0145"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0146"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0147"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0148"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0149"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0150"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0151"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0152"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0153"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0154"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0155"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0156"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0157"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0158"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0159"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0160"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0161"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0162"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0163"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0164"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0165"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0166"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0167"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0168"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0169"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0170"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0171"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0172"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0173"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0174"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0175"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0176"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0177"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0178"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0179"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0180"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0181"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0182"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0183"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0184"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0185"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0186"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0187"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0188"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0189"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0190"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0191"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0192"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0193"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0194"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0195"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0196"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0197"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0198"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0199"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0200"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0201"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0202"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0203"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0204"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0205"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0206"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0207"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0208"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0209"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0210"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0211"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0212"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0213"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0214"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0215"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0216"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0217"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0218"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0219"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0220"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0221"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0222"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0223"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0224"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0225"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0226"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0227"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0228"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0229"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0230"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0231"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0232"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0233"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0234"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0235"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0236"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0237"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0238"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0239"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0240"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0241"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0242"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0243"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0244"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0245"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0246"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0247"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0248"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0249"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0250"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0251"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0252"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0253"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0254"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0255"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0256"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0257"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0258"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0259"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0260"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0261"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0262"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0263"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0264"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0265"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0266"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0267"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0268"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0269"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0270"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0271"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0272"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0273"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0274"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0275"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0276"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0277"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0278"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0279"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0280"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0281"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0282"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0283"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0284"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0285"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0286"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0287"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0288"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0289"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0290"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0291"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0292"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0293"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0294"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0295"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0296"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0297"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0298"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0299"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0300"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0301"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0302"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0303"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0304"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0305"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0306"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0307"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0308"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0309"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0310"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0311"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0312"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0313"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0314"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0315"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0316"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0317"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0318"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0319"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0320"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0321"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0322"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0323"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0324"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0325"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0326"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0327"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0328"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0329"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0330"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0331"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0332"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0333"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0334"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0335"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0336"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0337"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0338"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0339"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0340"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0341"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0342"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0343"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0344"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0345"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0346"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0347"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0348"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0349"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0350"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0351"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0352"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0353"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0354"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0355"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0356"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0357"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0358"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0359"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0360"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0361"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0362"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0363"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0364"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0365"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0366"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0367"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0368"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0369"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0370"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0371"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0372"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0373"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0374"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0375"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0376"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0377"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0378"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0379"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0380"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0381"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0382"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0383"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0384"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0385"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0386"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0387"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0388"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0389"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0390"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0391"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0392"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0393"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0394"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0395"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0396"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0397"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0398"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0399"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0400"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0401"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0402"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0403"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0404"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0405"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0406"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0407"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0408"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0409"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0410"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0411"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0412"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0413"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0414"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0415"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0416"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0417"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0418"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0419"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0420"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0421"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0422"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0423"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0424"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0425"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0426"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0427"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0428"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0429"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0430"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0431"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0432"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0433"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0434"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0435"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0436"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0437"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0438"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0439"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0440"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0441"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0442"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0443"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0444"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0445"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0446"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0447"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0448"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0449"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0450"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0451"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0452"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0453"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0454"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0455"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0456"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0457"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0458"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0459"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0460"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0461"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0462"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0463"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0464"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0465"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0466"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0467"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0468"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0469"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0470"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0471"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0472"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0473"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0474"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0475"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0476"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0477"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0478"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0479"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0480"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0481"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0482"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0483"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0484"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0485"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0486"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0487"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0488"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0489"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0490"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0491"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0492"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0493"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0494"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0495"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0496"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0497"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0498"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0499"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0500"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0501"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0502"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0503"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0504"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0505"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0506"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0507"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0508"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0509"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0510"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0511"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0512"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0513"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0514"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0515"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0516"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0517"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0518"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0519"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0520"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0521"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0522"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0523"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0524"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0525"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0526"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0527"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0528"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0529"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0530"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0531"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0532"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0533"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0534"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0535"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0536"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0537"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0538"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0539"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0540"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0541"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0542"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0543"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0544"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0545"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0546"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0547"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0548"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0549"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0550"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0551"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0552"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0553"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0554"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0555"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0556"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0557"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0558"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0559"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0560"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0561"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0562"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0563"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0564"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0565"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0566"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0567"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0568"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0569"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0570"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0571"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0572"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0573"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0574"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0575"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0576"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0577"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0578"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0579"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0580"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0581"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0582"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0583"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0584"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0585"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0586"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0587"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0588"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0589"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0590"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0591"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0592"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0593"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0594"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0595"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0596"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0597"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0598"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0599"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0600"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0601"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0602"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0603"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0604"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0605"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0606"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0607"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0608"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0609"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0610"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0611"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0612"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0613"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0614"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0615"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0616"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0617"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0618"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0619"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0620"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0621"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0622"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0623"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0624"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0625"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0626"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0627"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0628"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0629"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0630"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0631"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0632"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0633"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0634"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0635"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0636"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0637"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0638"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0639"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0640"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0641"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0642"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0643"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0644"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0645"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0646"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0647"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0648"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0649"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0650"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0651"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0652"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0653"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0654"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0655"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0656"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0657"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0658"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0659"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0660"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0661"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0662"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0663"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0664"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0665"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0666"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0667"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0668"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0669"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0670"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0671"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0672"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0673"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0674"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0675"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0676"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0677"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0678"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0679"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0680"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0681"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0682"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0683"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0684"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0685"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0686"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0687"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0688"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0689"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0690"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0691"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0692"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0693"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0694"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0695"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0696"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0697"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0698"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0699"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0700"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0701"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0702"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0703"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0704"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0705"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0706"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0707"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0708"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0709"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0710"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0711"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0712"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0713"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0714"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0715"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0716"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0717"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0718"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0719"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0720"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0721"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0722"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0723"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0724"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0725"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0726"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0727"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0728"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0729"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0730"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0731"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0732"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0733"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0734"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0735"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0736"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0737"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0738"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0739"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0740"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0741"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0742"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0743"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0744"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0745"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0746"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0747"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0748"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0749"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0750"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0751"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0752"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0753"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0754"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0755"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0756"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0757"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0758"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0759"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0760"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0761"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0762"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0763"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0764"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0765"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0766"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0767"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0768"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0769"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0770"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0771"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0772"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0773"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0774"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0775"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0776"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0777"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0778"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0779"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0780"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0781"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0782"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0783"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0784"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0785"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0786"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0787"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0788"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0789"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0790"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0791"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0792"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0793"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0794"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0795"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0796"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0797"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0798"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0799"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0800"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0801"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0802"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0803"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0804"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0805"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0806"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0807"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0808"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0809"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0810"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0811"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0812"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0813"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0814"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0815"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0816"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0817"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0818"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0819"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0820"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0821"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0822"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0823"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0824"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0825"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0826"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0827"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0828"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0829"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0830"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0831"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0832"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0833"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0834"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0835"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0836"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0837"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0838"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0839"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0840"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0841"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0842"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0843"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0844"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0845"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0846"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0847"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0848"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0849"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0850"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0851"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0852"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0853"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0854"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0855"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0856"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0857"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0858"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0859"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0860"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0861"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0862"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0863"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0864"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0865"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0866"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0867"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0868"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0869"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0870"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0871"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0872"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0873"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0874"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0875"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0876"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0877"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0878"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0879"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0880"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0881"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0882"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0883"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0884"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0885"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0886"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0887"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T0888"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0889"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0890"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0891"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0892"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0893"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0894"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0895"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0896"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0897"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0898"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0899"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0900"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0901"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T0902"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0903"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0904"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0905"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0906"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T0907"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0908"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0909"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0910"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0911"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0912"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0913"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0914"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0915"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0916"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0917"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0918"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0919"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0920"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T0921"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0922"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0923"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0924"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0925"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0926"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0927"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0928"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0929"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0930"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T0931"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T0932"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0933"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0934"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0935"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0936"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T0937"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0938"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0939"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T0940"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0941"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0942"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0943"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0944"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0945"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0946"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0947"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0948"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0949"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0950"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0951"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0952"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T0953"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0954"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0955"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0956"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T0957"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0958"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0959"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0960"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0961"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0962"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0963"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T0964"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T0965"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0966"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0967"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0968"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0969"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0970"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0971"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0972"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T0973"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0974"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T0975"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T0976"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T0977"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0978"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0979"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0980"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0981"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0982"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0983"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0984"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T0985"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T0986"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0987"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T0988"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0989"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0990"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T0991"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.6,
+  "cell": "floating-0.6",
+  "id": "v04-T0992"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0993"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T0994"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0995"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T0996"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T0997"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0998"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T0999"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T1000"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T1001"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1002"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T1003"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T1004"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T1005"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T1006"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T1007"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T1008"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1009"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T1010"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1011"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T1012"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1013"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1014"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T1015"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T1016"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T1017"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T1018"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1019"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T1020"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T1021"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1022"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T1023"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T1024"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T1025"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T1026"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1027"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T1028"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T1029"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T1030"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T1031"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T1032"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1033"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T1034"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1035"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T1036"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T1037"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1038"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T1039"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1040"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1041"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T1042"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T1043"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T1044"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T1045"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T1046"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T1047"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1048"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T1049"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1050"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1051"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T1052"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T1053"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T1054"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1055"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1056"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.2,
+  "cell": "floating-0.2",
+  "id": "v04-T1057"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T1058"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1059"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T1060"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1061"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T1062"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1063"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T1064"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1065"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T1066"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T1067"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T1068"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T1069"
+ },
+ {
+  "artifact": "chess",
+  "op": "shadow",
+  "m": 0.2,
+  "cell": "shadow-0.2",
+  "id": "v04-T1070"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1071"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1072"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1073"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1074"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1075"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1076"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T1077"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T1078"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1079"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1080"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1081"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1082"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T1083"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1084"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1085"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1086"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1087"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1088"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1089"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T1090"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1091"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T1092"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1093"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T1094"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1095"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1096"
+ },
+ {
+  "artifact": "tank",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1097"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T1098"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T1099"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T1100"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1101"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1102"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1103"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T1104"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T1105"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T1106"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T1107"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1108"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T1109"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T1110"
+ },
+ {
+  "artifact": "headphones",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T1111"
+ },
+ {
+  "artifact": "character",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T1112"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.6,
+  "cell": "fov-0.6",
+  "id": "v04-T1113"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T1114"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1115"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T1116"
+ },
+ {
+  "artifact": "headphones",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T1117"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1118"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T1119"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1120"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1121"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T1122"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T1123"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T1124"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1125"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1126"
+ },
+ {
+  "artifact": "chair",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T1127"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T1128"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T1129"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1130"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "fov",
+  "m": 0.4,
+  "cell": "fov-0.4",
+  "id": "v04-T1131"
+ },
+ {
+  "artifact": "lamp",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1132"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.4,
+  "cell": "floating-0.4",
+  "id": "v04-T1133"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1134"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1135"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 1.0,
+  "cell": "shadow-1",
+  "id": "v04-T1136"
+ },
+ {
+  "artifact": "chess",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T1137"
+ },
+ {
+  "artifact": "vase",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T1138"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T1139"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T1140"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T1141"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1142"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1143"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T1144"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T1145"
+ },
+ {
+  "artifact": "chess",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T1146"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1147"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.2,
+  "cell": "fov-0.2",
+  "id": "v04-T1148"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1149"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1150"
+ },
+ {
+  "artifact": "lamp",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1151"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1152"
+ },
+ {
+  "artifact": "character",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1153"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1154"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1155"
+ },
+ {
+  "artifact": "headphones",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1156"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T1157"
+ },
+ {
+  "artifact": "chess",
+  "op": "floating",
+  "m": 1.0,
+  "cell": "floating-1",
+  "id": "v04-T1158"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1159"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 0.8,
+  "cell": "fov-0.8",
+  "id": "v04-T1160"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.8,
+  "cell": "roughness-0.8",
+  "id": "v04-T1161"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T1162"
+ },
+ {
+  "artifact": "tank",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1163"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T1164"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1165"
+ },
+ {
+  "artifact": "chair",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1166"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1167"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1168"
+ },
+ {
+  "artifact": "turbine",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1169"
+ },
+ {
+  "artifact": "tank",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T1170"
+ },
+ {
+  "artifact": "gears",
+  "op": "floating",
+  "m": 0.8,
+  "cell": "floating-0.8",
+  "id": "v04-T1171"
+ },
+ {
+  "artifact": "chair",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T1172"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T1173"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T1174"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T1175"
+ },
+ {
+  "artifact": "character",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T1176"
+ },
+ {
+  "artifact": "vase",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1177"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.4,
+  "id": "v04-T1178"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.2,
+  "cell": "roughness-0.2",
+  "id": "v04-T1179"
+ },
+ {
+  "artifact": "gears",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T1180"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.8,
+  "cell": "shadow-0.8",
+  "id": "v04-T1181"
+ },
+ {
+  "artifact": "chair",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1182"
+ },
+ {
+  "artifact": "turbine",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1183"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1184"
+ },
+ {
+  "artifact": "lamp",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1185"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1186"
+ },
+ {
+  "artifact": "vase",
+  "op": "roughness",
+  "m": 0.6,
+  "cell": "roughness-0.6",
+  "id": "v04-T1187"
+ },
+ {
+  "artifact": "gears",
+  "op": "fov",
+  "m": 1.0,
+  "cell": "fov-1",
+  "id": "v04-T1188"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.8,
+  "id": "v04-T1189"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 0.4,
+  "cell": "roughness-0.4",
+  "id": "v04-T1190"
+ },
+ {
+  "artifact": "turbine",
+  "op": "floating",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1191"
+ },
+ {
+  "artifact": "character",
+  "op": "shadow",
+  "m": 0.4,
+  "cell": "shadow-0.4",
+  "id": "v04-T1192"
+ },
+ {
+  "artifact": "pendulum",
+  "op": "roughness",
+  "m": 1.0,
+  "cell": "roughness-1",
+  "id": "v04-T1193"
+ },
+ {
+  "artifact": "vase",
+  "op": "shadow",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1194"
+ },
+ {
+  "artifact": "turbine",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.2,
+  "id": "v04-T1195"
+ },
+ {
+  "artifact": "tank",
+  "op": "fov",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 0.6,
+  "id": "v04-T1196"
+ },
+ {
+  "artifact": "gears",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T1197"
+ },
+ {
+  "artifact": "lamp",
+  "op": "roughness",
+  "m": 0.0,
+  "cell": "none-0",
+  "paired_m": 1.0,
+  "id": "v04-T1198"
+ },
+ {
+  "artifact": "headphones",
+  "op": "shadow",
+  "m": 0.6,
+  "cell": "shadow-0.6",
+  "id": "v04-T1199"
+ }
+]

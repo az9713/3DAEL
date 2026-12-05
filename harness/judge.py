@@ -11,6 +11,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OPS = ['floating', 'shadow', 'roughness', 'fov']
 MAGS = [0.2, 0.4, 0.6, 0.8, 1.0]
 RES = ROOT / 'results'
+REPS = 1  # set by --reps; each cell is judged REPS times (repeats re-judge the same screenshots)
+PREFIX = ''
 SCHEMA = {
     'type': 'object', 'required': ['verdicts'],
     'properties': {'verdicts': {'type': 'array', 'items': {
@@ -28,18 +30,18 @@ def build_trials():
     if key_path.exists():
         return json.loads(key_path.read_text())
     arts = sorted(p.stem for p in (ROOT / 'corpus').glob('*.html'))
-    cells = [(a, o, m) for a in arts for o in OPS for m in MAGS]
+    cells = [(a, o, m) for a in arts for o in OPS for m in MAGS] * REPS
     trials = [dict(artifact=a, op=o, m=m, cell=f'{o}-{m:g}') for a, o, m in cells]
     trials += [dict(artifact=a, op=o, m=0.0, cell='none-0', paired_m=m) for a, o, m in cells]
     random.Random(3).shuffle(trials)
     for i, t in enumerate(trials):
-        t['id'] = f'T{i:03d}'
+        t['id'] = f'{PREFIX}T{i:04d}'
         d = ROOT / 'trials' / t['id']
         d.mkdir(parents=True, exist_ok=True)
         src = ROOT / 'evidence' / t['artifact'] / t['cell']
         shutil.copy(src / 'f1.png', d / 'a.png')
         shutil.copy(src / 'f2.png', d / 'b.png')
-    RES.mkdir(exist_ok=True)
+    RES.mkdir(parents=True, exist_ok=True)
     key_path.write_text(json.dumps(trials, indent=1))
     return trials
 
@@ -80,7 +82,13 @@ def main():
     ap.add_argument('--model', default='sonnet')
     ap.add_argument('--workers', type=int, default=2)
     ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--reps', type=int, default=1)
+    ap.add_argument('--run', default='', help='results subfolder, e.g. v0.4')
     a = ap.parse_args()
+    global RES, REPS, PREFIX
+    REPS = a.reps
+    if a.run:
+        RES, PREFIX = ROOT / 'results' / a.run, a.run.replace('.', '') + '-'
     trials = build_trials()
     jpath = RES / 'judgments.jsonl'
     done = {r['id'] for r in map(json.loads, jpath.open()) if r.get('verdicts')} if jpath.exists() else set()

@@ -9,7 +9,7 @@ import json, pathlib, sys
 from collections import defaultdict
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-RES = ROOT / 'results'
+RES = ROOT / 'results' / (sys.argv[1] if len(sys.argv) > 1 else '')  # e.g. python harness/analyze.py v0.4
 TARGET = {'floating': 'SPA-01', 'shadow': 'LGT-01', 'roughness': 'MAT-01', 'fov': 'CAM-01'}
 MAGS = [0.2, 0.4, 0.6, 0.8, 1.0]
 
@@ -62,20 +62,20 @@ def main():
         rows.append(f"| {op} | {s['criterion']} | " + ' | '.join(f(s['hit_rate'].get(str(m))) for m in MAGS)
                     + f" | {f(s['false_alarm'])} (n={s['clean_n']}) | {s['m50'] if s['m50'] is not None else 'not reached'} | {f(s['off_target_fail_rate'])} |")
     # Per-artifact detail: hits over 5 magnitudes / FAILs over 5 clean repeats. A fixture whose clean
-    # version FAILs its own criterion in >= 3 of 5 repeats is not a valid baseline for that operator.
+    # version FAILs its own criterion in half or more of its clean repeats is not a valid baseline for that operator.
     per = defaultdict(lambda: [0, 0, 0, 0])  # (op, art) -> hits, n, clean fails, clean n
     for tid, v in judged.items():
         t = key[tid]; c = per[(t['op'], t['artifact'])]; fail = v.get(TARGET[t['op']]) == 'FAIL'
         if t['m'] == 0: c[2] += fail; c[3] += 1
         else: c[0] += fail; c[1] += 1
     arts = sorted({a for _, a in per})
-    rows += ['', 'Per artifact: hits over 5 magnitudes, then FAILs over 5 clean repeats.', '',
+    rows += ['', 'Per artifact: hits over mutated trials, then FAILs over clean trials.', '',
              '| Operator | ' + ' | '.join(arts) + ' |', '|' + ' --- |' * (len(arts) + 1)]
     for op in TARGET:
         rows.append(f'| {op} | ' + ' | '.join('%d/%d, %d/%d' % tuple(per[(op, a)]) for a in arts) + ' |')
     valid = {}
     for op in TARGET:
-        ok = {a for a in arts if per[(op, a)][2] < 3}
+        ok = {a for a in arts if per[(op, a)][2] < per[(op, a)][3] / 2}
         hits, fas = defaultdict(list), []
         for tid, v in judged.items():
             t = key[tid]
@@ -86,11 +86,11 @@ def main():
                      'm50': m50([(m, sum(h) / len(h)) for m, h in sorted(hits.items())], fa)}
     summary['valid_baseline'] = valid
     (RES / 'summary.json').write_text(json.dumps(summary, indent=1))
-    rows += ['', 'Valid baselines only (clean version FAILs in fewer than 3 of 5 repeats):', '',
+    rows += ['', 'Valid baselines only (clean version FAILs in fewer than half of its repeats):', '',
              '| Operator | Artifacts kept | False alarm | m50 |', '| --- | --- | --- | --- |']
     rows += [f"| {op} | {len(v['artifacts'])} | {v['false_alarm']:.2f} | {v['m50'] if v['m50'] is not None else 'not reached'} |"
              for op, v in valid.items()]
-    (RES / 'summary.md').write_text(f"Judged {len(judged)} of {len(key)} trials. Hit rates have n=10 per cell.\n\n" + '\n'.join(rows) + '\n')
+    (RES / 'summary.md').write_text(f"Judged {len(judged)} of {len(key)} trials. Hit rates have n={len(cells[("fov", 1.0)])} per cell.\n\n" + '\n'.join(rows) + '\n')
     print((RES / 'summary.md').read_text())
 
 

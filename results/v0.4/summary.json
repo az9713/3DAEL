@@ -1,0 +1,186 @@
+{
+ "judged": 1200,
+ "of": 1200,
+ "ops": {
+  "floating": {
+   "criterion": "SPA-01",
+   "false_alarm": 0.0,
+   "clean_n": 150,
+   "clean_inconclusive": 0.0,
+   "hit_rate": {
+    "0.2": 0.16666666666666666,
+    "0.4": 0.43333333333333335,
+    "0.6": 0.5,
+    "0.8": 0.5666666666666667,
+    "1.0": 0.6
+   },
+   "n_per_m": {
+    "0.2": 30,
+    "0.4": 30,
+    "0.6": 30,
+    "0.8": 30,
+    "1.0": 30
+   },
+   "inconclusive": {
+    "0.2": 0.0,
+    "0.4": 0.0,
+    "0.6": 0.0,
+    "0.8": 0.0,
+    "1.0": 0.0
+   },
+   "m50": 0.6,
+   "off_target_fail_rate": 0.22
+  },
+  "shadow": {
+   "criterion": "LGT-01",
+   "false_alarm": 0.0,
+   "clean_n": 150,
+   "clean_inconclusive": 0.0,
+   "hit_rate": {
+    "0.2": 0.0,
+    "0.4": 0.0,
+    "0.6": 0.0,
+    "0.8": 0.16666666666666666,
+    "1.0": 1.0
+   },
+   "n_per_m": {
+    "0.2": 30,
+    "0.4": 30,
+    "0.6": 30,
+    "0.8": 30,
+    "1.0": 30
+   },
+   "inconclusive": {
+    "0.2": 0.0,
+    "0.4": 0.0,
+    "0.6": 0.0,
+    "0.8": 0.0,
+    "1.0": 0.0
+   },
+   "m50": 0.88,
+   "off_target_fail_rate": 0.06222222222222222
+  },
+  "roughness": {
+   "criterion": "MAT-01",
+   "false_alarm": 0.02,
+   "clean_n": 150,
+   "clean_inconclusive": 0.006666666666666667,
+   "hit_rate": {
+    "0.2": 0.26666666666666666,
+    "0.4": 0.5,
+    "0.6": 0.5,
+    "0.8": 0.5,
+    "1.0": 0.5
+   },
+   "n_per_m": {
+    "0.2": 30,
+    "0.4": 30,
+    "0.6": 30,
+    "0.8": 30,
+    "1.0": 30
+   },
+   "inconclusive": {
+    "0.2": 0.0,
+    "0.4": 0.0,
+    "0.6": 0.0,
+    "0.8": 0.0,
+    "1.0": 0.0
+   },
+   "m50": null,
+   "off_target_fail_rate": 0.044444444444444446
+  },
+  "fov": {
+   "criterion": "CAM-01",
+   "false_alarm": 0.18,
+   "clean_n": 150,
+   "clean_inconclusive": 0.0,
+   "hit_rate": {
+    "0.2": 0.13333333333333333,
+    "0.4": 0.13333333333333333,
+    "0.6": 0.36666666666666664,
+    "0.8": 0.9,
+    "1.0": 1.0
+   },
+   "n_per_m": {
+    "0.2": 30,
+    "0.4": 30,
+    "0.6": 30,
+    "0.8": 30,
+    "1.0": 30
+   },
+   "inconclusive": {
+    "0.2": 0.0,
+    "0.4": 0.0,
+    "0.6": 0.0,
+    "0.8": 0.0,
+    "1.0": 0.0
+   },
+   "m50": 0.684,
+   "off_target_fail_rate": 0.04666666666666667
+  }
+ },
+ "valid_baseline": {
+  "floating": {
+   "artifacts": [
+    "chair",
+    "character",
+    "chess",
+    "gears",
+    "headphones",
+    "lamp",
+    "pendulum",
+    "tank",
+    "turbine",
+    "vase"
+   ],
+   "false_alarm": 0.0,
+   "m50": 0.6
+  },
+  "shadow": {
+   "artifacts": [
+    "chair",
+    "character",
+    "chess",
+    "gears",
+    "headphones",
+    "lamp",
+    "pendulum",
+    "tank",
+    "turbine",
+    "vase"
+   ],
+   "false_alarm": 0.0,
+   "m50": 0.88
+  },
+  "roughness": {
+   "artifacts": [
+    "chair",
+    "character",
+    "chess",
+    "gears",
+    "headphones",
+    "lamp",
+    "pendulum",
+    "tank",
+    "turbine",
+    "vase"
+   ],
+   "false_alarm": 0.02,
+   "m50": null
+  },
+  "fov": {
+   "artifacts": [
+    "chair",
+    "character",
+    "gears",
+    "headphones",
+    "lamp",
+    "pendulum",
+    "tank",
+    "vase"
+   ],
+   "false_alarm": 0.008333333333333333,
+   "m50": 0.663
+  }
+ }
+}

@@ -7,7 +7,7 @@ Judged 400 of 400 trials. Hit rates have n=10 per cell.
 | roughness | MAT-01 | 0.30 | 0.50 | 0.50 | 0.60 | 0.50 | 0.04 (n=50) | 0.64 | 0.14 |
 | fov | CAM-01 | 0.10 | 0.10 | 0.50 | 0.90 | 1.00 | 0.06 (n=50) | 0.615 | 0.13 |
 
-Per artifact: hits over 5 magnitudes, then FAILs over 5 clean repeats.
+Per artifact: hits over mutated trials, then FAILs over clean trials.
 
 | Operator | chair | character | chess | gears | headphones | lamp | pendulum | tank | turbine | vase |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ Per artifact: hits over 5 magnitudes, then FAILs over 5 clean repeats.
 | roughness | 0/5, 0/5 | 4/5, 0/5 | 5/5, 0/5 | 0/5, 0/5 | 4/5, 0/5 | 0/5, 0/5 | 5/5, 2/5 | 1/5, 0/5 | 0/5, 0/5 | 5/5, 0/5 |
 | fov | 3/5, 0/5 | 3/5, 0/5 | 2/5, 1/5 | 1/5, 0/5 | 2/5, 0/5 | 3/5, 0/5 | 3/5, 0/5 | 2/5, 0/5 | 5/5, 0/5 | 2/5, 2/5 |
 
-Valid baselines only (clean version FAILs in fewer than 3 of 5 repeats):
+Valid baselines only (clean version FAILs in fewer than half of its repeats):
 
 | Operator | Artifacts kept | False alarm | m50 |
 | --- | --- | --- | --- |
