@@ -54,7 +54,17 @@ The lab covers all twelve dimensions using controlled WebGL scenes, randomized A
 - [Example specification](examples/product-viewer.json): product viewer acceptance contract.
 - [Independent verifier instructions](judges/independent-verifier.md): evidence-based verdicts, defect reporting and calibration.
 
-The browser laboratory requires WebGL and access to the CDN. Browser execution has not yet been verified.
+The browser laboratory requires WebGL and access to the CDN. It was loaded and checked in Chromium on 2026-12-05.
+
+## v0.3 mutation harness (experimental)
+
+The harness measures how large a defect must be before a judge detects it. It injects graded defects into running Three.js scenes, captures screenshots, and runs a blind judge. First run: 10 scenes, 4 defect types, 5 magnitudes, 1 judge, 400 trials. [Results and limits](results/README.md).
+
+```
+python harness/run.py      # capture evidence/ (Playwright + Chromium)
+python harness/judge.py    # 400 blind trials via Claude Code (claude -p), resumable
+python harness/analyze.py  # results/summary.md
+```
 
 ## Roadmap
 
