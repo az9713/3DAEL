@@ -1,0 +1,52 @@
+{
+  "version": "0.2",
+  "artifact": {
+    "name": "Interactive product viewer",
+    "category": "showcase",
+    "environment": "Desktop Chromium, 1280x720 viewport; record hardware"
+  },
+  "criteria": [
+    {
+      "id": "GEO-01",
+      "dimension": "geometry",
+      "requirement": "No visible intersecting or floating parts in the assembled product",
+      "test": "Orbit around all sides and inspect contact regions",
+      "evidence": [
+        "screenshot",
+        "source_inspection"
+      ],
+      "mandatory": true
+    },
+    {
+      "id": "CAM-01",
+      "dimension": "composition",
+      "requirement": "Entire product visible on initial load",
+      "test": "Capture initial viewport before input; inspect silhouette and panel obstruction",
+      "evidence": [
+        "screenshot"
+      ],
+      "mandatory": true
+    },
+    {
+      "id": "INT-01",
+      "dimension": "interactivity",
+      "requirement": "Material selector visibly updates the selected surface",
+      "test": "Select each material and compare rendered state with selected control",
+      "evidence": [
+        "interaction_trace",
+        "screenshot"
+      ],
+      "mandatory": true
+    },
+    {
+      "id": "PERF-01",
+      "dimension": "performance",
+      "requirement": "p95 frame interval at most 16.67 ms during a 10-second orbit on reference hardware",
+      "test": "Collect requestAnimationFrame intervals after warmup; report p95 and hardware",
+      "evidence": [
+        "numeric_measurement"
+      ],
+      "mandatory": false
+    }
+  ]
+}
