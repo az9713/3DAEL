@@ -66,6 +66,23 @@ python harness/judge.py    # 400 blind trials via Claude Code (claude -p), resum
 python harness/analyze.py  # results/summary.md
 ```
 
+### The 10 test scenes
+
+Each scene is one HTML file in `corpus/`. Open it live in the browser (three.js r170 loads from a CDN):
+
+| Scene | Type |
+| --- | --- |
+| [chair](https://az9713.github.io/3dael/corpus/chair.html) | Product viewer: wooden chair |
+| [character](https://az9713.github.io/3dael/corpus/character.html) | Game: idle character with HUD |
+| [chess](https://az9713.github.io/3dael/corpus/chess.html) | Game: chess endgame board |
+| [gears](https://az9713.github.io/3dael/corpus/gears.html) | Simulation: meshing gears |
+| [headphones](https://az9713.github.io/3dael/corpus/headphones.html) | Product viewer: headphones on stand |
+| [lamp](https://az9713.github.io/3dael/corpus/lamp.html) | Product viewer: desk lamp |
+| [pendulum](https://az9713.github.io/3dael/corpus/pendulum.html) | Simulation: simple pendulum |
+| [tank](https://az9713.github.io/3dael/corpus/tank.html) | Game: toy tank |
+| [turbine](https://az9713.github.io/3dael/corpus/turbine.html) | Simulation: wind turbine |
+| [vase](https://az9713.github.io/3dael/corpus/vase.html) | Showcase: glazed vase |
+
 ## Roadmap
 
 | Version | Planned milestone |
