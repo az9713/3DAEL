@@ -2,7 +2,7 @@
 
 **A shared language for specifying, generating, evaluating and systematically improving AI-generated 3D artifacts.**
 
-[Interactive vocabulary handbook — live website](https://az9713.github.io/3dael/)
+[Interactive vocabulary handbook — live website](https://az9713.github.io/3DAEL/)
 
 ## Motivation
 
@@ -46,7 +46,7 @@ The standalone HTML handbook contains 262 glossary entries, live search, 12 pair
 
 ## Evaluation laboratory
 
-[Open the interactive defect laboratory](https://az9713.github.io/3dael/lab.html).
+[Open the interactive defect laboratory](https://az9713.github.io/3DAEL/lab.html).
 
 The lab covers all twelve dimensions using controlled WebGL scenes, randomized A/B examples, orbit and zoom controls, explicit acceptance criteria, trial scoring and JSON export. The performance case is an intentionally shared frame-pacing demonstration, not an independently attributable A/B benchmark. The examples are teaching fixtures, not validated ground truth for general aesthetic quality. Three.js is loaded from a pinned public CDN; no analytics are used.
 
@@ -83,16 +83,16 @@ Each link opens the live scene (three.js r170 loads from a CDN). The 4 number co
 
 | Scene | Type | Floating | Shadow | Gloss | Zoom | What the scene shows about the judge |
 | --- | --- | --- | --- | --- | --- | --- |
-| [chair](https://az9713.github.io/3dael/corpus/chair.html) | Product viewer: wooden chair | 12 | 3 | 0 | 6 | Flat wooden faces hide gloss: 0 catches |
-| [character](https://az9713.github.io/3dael/corpus/character.html) | Game: idle character with HUD | 12 | 3 | 12 | 9 | Curved body shows gloss well |
-| [chess](https://az9713.github.io/3dael/corpus/chess.html) | Game: chess endgame board | 0 | 6 | 13 | 5 | Short pieces: the lift is too small to see |
-| [gears](https://az9713.github.io/3dael/corpus/gears.html) | Simulation: meshing gears | 0 | 3 | 0 | 3 | Thin, flat parts: the hardest scene |
-| [headphones](https://az9713.github.io/3dael/corpus/headphones.html) | Product viewer: headphones on stand | 10 | 4 | 13 | 6 | Curved cups show gloss well |
-| [lamp](https://az9713.github.io/3dael/corpus/lamp.html) | Product viewer: desk lamp | 3 | 3 | 0 | 9 | Few floating catches (3 of 15); cause not tested |
-| [pendulum](https://az9713.github.io/3dael/corpus/pendulum.html) | Simulation: simple pendulum | 12 | 4 | 15 | 8 | Sphere bob: every gloss defect caught |
-| [tank](https://az9713.github.io/3dael/corpus/tank.html) | Game: toy tank | 6 | 3 | 0 | 6 | Box-shaped hull hides gloss |
-| [turbine](https://az9713.github.io/3dael/corpus/turbine.html) | Simulation: wind turbine | 4 | 3 | 0 | 9 | Tall, thin subject: needed a wider camera in v0.4 |
-| [vase](https://az9713.github.io/3dael/corpus/vase.html) | Showcase: glazed vase | 9 | 3 | 15 | 6 | Round body: every gloss defect caught |
+| [chair](https://az9713.github.io/3DAEL/corpus/chair.html) | Product viewer: wooden chair | 12 | 3 | 0 | 6 | Flat wooden faces hide gloss: 0 catches |
+| [character](https://az9713.github.io/3DAEL/corpus/character.html) | Game: idle character with HUD | 12 | 3 | 12 | 9 | Curved body shows gloss well |
+| [chess](https://az9713.github.io/3DAEL/corpus/chess.html) | Game: chess endgame board | 0 | 6 | 13 | 5 | Short pieces: the lift is too small to see |
+| [gears](https://az9713.github.io/3DAEL/corpus/gears.html) | Simulation: meshing gears | 0 | 3 | 0 | 3 | Thin, flat parts: the hardest scene |
+| [headphones](https://az9713.github.io/3DAEL/corpus/headphones.html) | Product viewer: headphones on stand | 10 | 4 | 13 | 6 | Curved cups show gloss well |
+| [lamp](https://az9713.github.io/3DAEL/corpus/lamp.html) | Product viewer: desk lamp | 3 | 3 | 0 | 9 | Few floating catches (3 of 15); cause not tested |
+| [pendulum](https://az9713.github.io/3DAEL/corpus/pendulum.html) | Simulation: simple pendulum | 12 | 4 | 15 | 8 | Sphere bob: every gloss defect caught |
+| [tank](https://az9713.github.io/3DAEL/corpus/tank.html) | Game: toy tank | 6 | 3 | 0 | 6 | Box-shaped hull hides gloss |
+| [turbine](https://az9713.github.io/3DAEL/corpus/turbine.html) | Simulation: wind turbine | 4 | 3 | 0 | 9 | Tall, thin subject: needed a wider camera in v0.4 |
+| [vase](https://az9713.github.io/3DAEL/corpus/vase.html) | Showcase: glazed vase | 9 | 3 | 15 | 6 | Round body: every gloss defect caught |
 
 Read across the Shadow column: the judge caught a faded shadow almost only when it was fully gone. 3 of the 15 trials per scene remove the shadow fully, and 7 of the 10 scenes have exactly 3 catches. Read down the Gloss column: the judge caught 68 of 75 gloss defects on the 5 curved subjects and 0 of 75 on the 5 flat-faced subjects.
 
