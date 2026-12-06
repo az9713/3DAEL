@@ -22,4 +22,8 @@ subject.add(mesh(new THREE.BoxGeometry(1,1,.1),wood,0,1.1,-.45));
 const clock=new THREE.Clock();
 renderer.setAnimationLoop(()=>{const t=clock.getElapsedTime();subject.rotation.y=t*.3;renderer.render(scene,camera);});
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
-</script></body></html>
+</script><div id="3dael-note" style="position:fixed;left:0;right:0;bottom:0;padding:8px 14px;background:rgba(15,23,42,.88);color:#cbd5e1;font:13px system-ui;border-top:1px solid #334155">
+<b style="color:#fb923c">3DAEL test scene.</b> A clean fixture: it must pass 4 3DAEL checks (subject on the floor, visible shadow, soft highlights, subject fully in frame). The harness injects defects into it to measure how large a defect must be before an AI judge notices.
+<a style="color:#2dd4bf" href="https://github.com/az9713/3dael#the-10-test-scenes">What this scene tests</a></div>
+<script>if(navigator.webdriver)document.getElementById('3dael-note').remove()/* harness screenshots stay identical */</script>
+</body></html>
