@@ -1,5 +1,8 @@
 harness/.cache/
-evidence/
+/evidence/
 trials/
 __pycache__/
 3DAEL review*.html
+verification/.venv/
+verification/node_modules/
+verification/.pytest_cache/

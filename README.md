@@ -4,6 +4,8 @@
 
 [Interactive vocabulary handbook — live website](https://az9713.github.io/3dael/)
 
+`verification/` is the lab regression suite, moved from `3DAEL-verification-harness`. `harness/` is the mutation study (the 400-trial and 1,200-trial runs). `results/v0.3` and `results/v0.4` are those study runs. The README roadmap uses the same numbers for other milestones.
+
 ## Motivation
 
 AI can generate sophisticated 3D environments, interactive simulations, games and product visualizations. Vague descriptions such as "make it realistic" or "make it beautiful" are difficult to translate into verifiable acceptance criteria. 3DAEL aims to bridge human intent, generation prompts and independent verification using precise domain vocabulary, observable evidence and reproducible tests.
