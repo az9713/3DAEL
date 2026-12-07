@@ -60,7 +60,7 @@
 <main>
 <header class="mast">
   <h1>How a practitioner uses 3DAEL 0.2.1</h1>
-  <p class="meta">7 December 2026, America/Los_Angeles. Written from <code>az9713/3DAEL</code> at merge <code>38b5d8e</code>. This page is not in that repository.</p>
+  <p class="meta">7 December 2026, America/Los_Angeles. The examples follow specification 0.2.1 on <code>az9713/3DAEL</code> <code>main</code>.</p>
 </header>
 
 <div class="callout where">
@@ -93,6 +93,28 @@
   "mandatory": true
 }</pre>
 <p>The prefixes are fixed. Geometry is <code>GEO-</code>, materials <code>MAT-</code>, lighting <code>LGT-</code>, composition <code>CAM-</code>, art direction <code>ART-</code>, spatial coherence <code>SPA-</code>, animation <code>ANI-</code>, physical fidelity <code>PHY-</code>, interactivity <code>INT-</code>, UI and UX <code>UX-</code>, performance <code>PERF-</code>, and prompt adherence <code>REQ-</code>.</p>
+<h3>Example: the sole must touch the floor</h3>
+<p>The shoe looks finished in a beauty render, but the sole hovers a finger’s width above the ground. That is not a lighting opinion and it is not “premium.” The glossary id is <code>spatial_coherence.floating_geometry</code>. The check id starts with <code>SPA-</code>.</p>
+<pre>{
+  "id": "SPA-01",
+  "dimension": "spatial_coherence",
+  "term_ids": ["spatial_coherence.floating_geometry"],
+  "requirement": "The sole rests on the ground plane with no visible gap in a side view.",
+  "test": "Set the camera to the side, frame the sole and the floor, and look for a gap.",
+  "evidence": ["screenshot"],
+  "mandatory": true
+}</pre>
+<h3>Example: four checks for the same shoe</h3>
+<table>
+  <thead><tr><th>Id</th><th>Glossary id</th><th>What must be true</th><th>Door?</th></tr></thead>
+  <tbody>
+    <tr><td>CAM-01</td><td><code>composition.framing</code></td><td>The whole shoe is in the first frame.</td><td>Yes</td></tr>
+    <tr><td>SPA-01</td><td><code>spatial_coherence.floating_geometry</code></td><td>The sole touches the floor in a side view.</td><td>Yes</td></tr>
+    <tr><td>INT-01</td><td><code>interactivity.state_synchronization</code></td><td>Choosing “navy” turns the upper navy.</td><td>Yes</td></tr>
+    <tr><td>PERF-01</td><td><code>performance.frame_time</code></td><td>Report the slow tail of frame intervals while the shoe orbits. Name the machine.</td><td>No</td></tr>
+  </tbody>
+</table>
+<p>A sentence that does not survive this table: “Make it feel expensive.” There is no glossary id for that, so it is not a check. If you mean a restrained palette, cite <code>art_direction.palette</code> and say which colors are allowed.</p>
 <p>A performance check must also name the instrument. The example uses <code>"measure": "frame_interval"</code>. That means the clock is the time between animation frames, not a graphics-card profile and not a cold-load timer. The allowed names are <code>none</code>, <code>frame_interval</code>, <code>load_time</code>, <code>memory</code>, and <code>gpu_time</code>. The product viewer’s performance check is optional. A person can ship the page when that number is missing. They cannot ship it when a mandatory check is missing.</p>
 <p>Evidence is a closed list: screenshot, video, interaction trace, numeric measurement, source inspection, human review, or a published URL. For a check about what something looks like, a look at the source code is not enough by itself. The checker refuses a visual check whose only evidence is <code>source_inspection</code>. You may still attach the source beside a screenshot.</p>
 
@@ -113,7 +135,36 @@
   <li><code>confidence</code>: low, medium, or high</li>
   <li><code>waiver</code>, only when the status is NOT_APPLICABLE. It must name the specification change that dropped the check</li>
 </ul>
-<p>Write the symptom and the cause in different boxes. A missing shadow under the shoe is something you saw. It is not, by itself, proof the mesh is wrong. If you did not capture the first picture, the framing check is INCONCLUSIVE. It is not a polite pass. The example record in <code>examples/product-viewer.judge.json</code> is inconclusive on every check for that reason: it is a shape example, and no session was captured.</p>
+<p>Write the symptom and the cause in different boxes. A missing shadow under the shoe is something you saw. It is not, by itself, proof the mesh is wrong. If you did not capture the first picture, the framing check is INCONCLUSIVE. It is not a polite pass. The record shipped in <code>examples/product-viewer.judge.json</code> is inconclusive on every check for that reason: no session was captured.</p>
+<h3>Example: the heel is cropped</h3>
+<p>You loaded the page and did not touch the camera. The heel is outside the picture. You do not know yet whether the camera is too close or the shoe is too big. You record the picture, not the guess.</p>
+<pre>{
+  "id": "CAM-01",
+  "status": "FAIL",
+  "evidence": [{ "type": "screenshot", "ref": "evidence/shoe-initial.png" }],
+  "observed_symptom": "On first load, the heel is outside the right edge of the frame.",
+  "suspected_cause": null,
+  "severity": null,
+  "corrective_action": "Pull the camera back until the whole shoe is inside the first frame.",
+  "retest": "Reload the page, do not touch the camera, and capture the first frame again.",
+  "confidence": "high"
+}</pre>
+<h3>Example: the navy swatch works</h3>
+<pre>{
+  "id": "INT-01",
+  "status": "PASS",
+  "evidence": [
+    { "type": "interaction_trace", "ref": "evidence/shoe-navy-click.json" },
+    { "type": "screenshot", "ref": "evidence/shoe-navy.png" }
+  ],
+  "observed_symptom": "After choosing navy, the upper is navy and the control reads navy.",
+  "suspected_cause": null,
+  "severity": null,
+  "corrective_action": "None.",
+  "retest": "Choose navy again from a fresh load.",
+  "confidence": "high"
+}</pre>
+<p>The pass does not cancel the cropped heel. <code>CAM-01</code> is still a door.</p>
 <p>Leave severity null until you have a worked scale. Version 0.2.1 does not define when a gap is critical and when it is minor.</p>
 
 <h2>6. Apply the door rule</h2>
@@ -128,7 +179,16 @@
     <tr><td>Every mandatory check is PASS</td><td>PASS. Optional checks can still be reported beside that. Passing does not mean this shoe is prettier than another shoe.</td></tr>
   </tbody>
 </table>
-<p>A worked case. The shoe’s first frame crops the heel. <code>CAM-01</code> is mandatory, so the verdict is FAIL even if the material control is delightful and the frame rate is fine. Another day you never took the first picture. <code>CAM-01</code> is INCONCLUSIVE, nothing mandatory failed, and the verdict is INCONCLUSIVE. You go back and take the picture. You do not average the delight against the missing evidence.</p>
+<h3>Three mornings with the same shoe</h3>
+<table>
+  <thead><tr><th>Morning</th><th>CAM-01</th><th>SPA-01</th><th>INT-01</th><th>PERF-01, optional</th><th>Verdict</th></tr></thead>
+  <tbody>
+    <tr><td>The heel is cropped. The sole sits on the floor. Navy works. The orbit log is fine.</td><td>FAIL</td><td>PASS</td><td>PASS</td><td>PASS</td><td>FAIL</td></tr>
+    <tr><td>You never saved the first picture. The sole and the swatch were checked.</td><td>INCONCLUSIVE</td><td>PASS</td><td>PASS</td><td>not measured</td><td>INCONCLUSIVE</td></tr>
+    <tr><td>The whole shoe is in frame, the sole touches, and navy works. You skipped the orbit timer.</td><td>PASS</td><td>PASS</td><td>PASS</td><td>INCONCLUSIVE</td><td>PASS</td></tr>
+  </tbody>
+</table>
+<p>On the first morning the frame-rate log cannot rescue the cropped heel, because <code>CAM-01</code> is mandatory. On the second morning nothing failed, but a door was not passed, so you do not call the shoe accepted. On the third morning every door passed. The missing timer stays in the record and does not close the door, because that check was optional.</p>
 <p>Both shipped examples print <code>ok INCONCLUSIVE</code> when you run the checker. That is the honest result of records that name their missing pictures.</p>
 
 <h2>7. What you hand to the next person</h2>
@@ -147,7 +207,7 @@
 </div>
 
 <footer>
-  <p>Read from merge <code>38b5d8e</code> on <code>C:\Users\simon\Downloads\3dael_me</code>: <code>specifications/glossary.json</code>, <code>specifications/artifact.schema.json</code>, <code>specifications/judge.schema.json</code>, <code>specifications/check_record.py</code>, <code>examples/product-viewer.json</code>, <code>examples/product-viewer.judge.json</code>, and <code>judges/independent-verifier.md</code>. The repository was not edited to make this page.</p>
+  <p>The shoe examples follow <code>examples/product-viewer.json</code>, <code>specifications/glossary.json</code>, <code>specifications/judge.schema.json</code>, and <code>specifications/check_record.py</code> on <code>az9713/3DAEL</code> <code>main</code>. The cropped-heel and navy records are illustrations on this page. They are not extra files in <code>examples/</code>.</p>
 </footer>
 </main>
 </body>
