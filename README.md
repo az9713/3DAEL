@@ -58,6 +58,7 @@ The lab is v0.2.1. It covers all twelve dimensions using controlled WebGL scenes
 - [Example specification](examples/product-viewer.json) and [its judge record](examples/product-viewer.judge.json). The category is `product_viewer`.
 - [DamagedHelmet specification](examples/damaged-helmet.json): a public glTF sample, not the product viewer.
 - [Independent verifier instructions](judges/independent-verifier.md). Check a pair with `python specifications/check_record.py SPEC.json JUDGE.json`.
+- [Command line and MCP](3dael-tools.html): install `3dael`, look up glossary ids, validate files, and connect the server to an agent.
 
 The browser laboratory requires WebGL and access to the CDN. It was loaded and checked in Chromium on 2026-12-05.
 

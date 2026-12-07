@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install and use the 3DAEL command line and MCP</title>
+<style>
+  :root {
+    --ink: #f5f5f4;
+    --muted: #a8a29e;
+    --line: #44403c;
+    --paper: #1c1917;
+    --card: #292524;
+    --accent: #93c5fd;
+    --accent-soft: #1e293b;
+    --warn: #fdba74;
+    --warn-bg: #3f2a14;
+    --ok: #86efac;
+    --ok-bg: #14532d;
+  }
+  * { box-sizing: border-box; }
+  html { color-scheme: dark; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.58 "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+  }
+  main { max-width: 840px; margin: 0 auto; padding: 40px 28px 88px; }
+  header.mast { border-bottom: 3px solid var(--accent); padding-bottom: 18px; margin-bottom: 22px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.02em; }
+  h2 { font-size: 1.32rem; line-height: 1.3; margin: 2rem 0 0.5rem; color: var(--accent); }
+  h3 { font-size: 1.08rem; margin: 1.25rem 0 0.35rem; }
+  .meta { color: var(--muted); margin: 0; }
+  a { color: var(--accent); }
+  p { margin: 0.7rem 0; }
+  .callout { border: 1px solid var(--line); background: var(--card); padding: 14px 16px; margin: 16px 0; }
+  .callout.where { border-left: 5px solid var(--accent); background: var(--accent-soft); }
+  .callout.warn { border-left: 5px solid var(--warn); background: var(--warn-bg); }
+  .callout.ok { border-left: 5px solid var(--ok); background: var(--ok-bg); }
+  .callout strong.kicker { display: block; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 4px; }
+  code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: 0.88em; }
+  ul, ol { margin: 0.45rem 0 0.7rem; padding-left: 1.25rem; }
+  li { margin: 0.35rem 0; }
+  pre { background: #0c0a09; border: 1px solid var(--line); padding: 12px; overflow: auto; line-height: 1.45; font-family: ui-monospace, Consolas, monospace; font-size: 0.86em; color: var(--ink); }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0 18px; font-size: 0.95rem; background: var(--card); }
+  th, td { border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; padding: 8px 10px; }
+  th { color: var(--accent); }
+  footer { margin-top: 32px; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); padding-top: 12px; }
+</style>
+</head>
+<body>
+<main>
+<header class="mast">
+  <h1>Install and use the 3DAEL command line and MCP</h1>
+  <p class="meta">7 December 2026, America/Los_Angeles. These tools read specification 0.2.1 from this repository. They do not change <code>lab.html</code>.</p>
+</header>
+
+<div class="callout where">
+  <strong class="kicker">What you get</strong>
+  A <code>3dael</code> command for your own terminal, and an MCP server an agent can start. Both look up glossary ids, check a specification, check a judge record, and apply the door rule.
+</div>
+
+<h2>1. Install</h2>
+<p>You need Python 3.11 or newer. From a clone of <code>https://github.com/az9713/3DAEL.git</code>:</p>
+<pre>python -m pip install -e .</pre>
+<p>That installs the <code>3dael</code> command and the MCP library <code>mcp</code> (version 1.x). Check it:</p>
+<pre>3dael terms framing --limit 3</pre>
+<p>You should see <code>composition.framing</code> and a short gloss. If the command is not found, use <code>python -m threedael.cli terms framing</code> from the same folder.</p>
+
+<h2>2. The command line</h2>
+<table>
+  <thead><tr><th>Command</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td><code>3dael terms QUERY</code></td><td>Find glossary ids. Add <code>--json</code> for a machine-readable list, and <code>--limit 5</code> to shorten it.</td></tr>
+    <tr><td><code>3dael term ID</code></td><td>Show one entry, such as <code>3dael term composition.framing</code>.</td></tr>
+    <tr><td><code>3dael validate-spec FILE</code></td><td>Check that a specification matches version 0.2.1, cites real glossary ids, and does not use source inspection as the only evidence for a visual check.</td></tr>
+    <tr><td><code>3dael validate-judge FILE</code></td><td>Check that a judge record matches the one answer sheet.</td></tr>
+    <tr><td><code>3dael check SPEC JUDGE</code></td><td>Do both checks, then apply the door rule. Prints <code>ok PASS</code>, <code>ok FAIL</code>, or <code>ok INCONCLUSIVE</code>.</td></tr>
+  </tbody>
+</table>
+<p>Try the files that ship with the repository:</p>
+<pre>3dael validate-spec examples/product-viewer.json
+3dael validate-judge examples/product-viewer.judge.json
+3dael check examples/product-viewer.json examples/product-viewer.judge.json</pre>
+<p>The last line prints <code>ok INCONCLUSIVE</code>. That record has no screenshots. The door stays shut until every mandatory check is PASS. The same commands work on <code>examples/damaged-helmet.json</code> and <code>examples/damaged-helmet.judge.json</code>.</p>
+<p>The older command still works and calls the same checker:</p>
+<pre>python specifications/check_record.py examples/product-viewer.json examples/product-viewer.judge.json</pre>
+
+<h2>3. Connect the MCP server</h2>
+<p>The server reads and writes protocol messages on standard input and output. It does not open a port. The host starts it. The command, from the clone, is:</p>
+<pre>python -m threedael.mcp_server</pre>
+<p>In a Cursor <code>mcp.json</code>, point the command at the Python that has the package installed, and set the working directory to the clone so the server can find <code>specifications/</code>:</p>
+<pre>{
+  "mcpServers": {
+    "3dael": {
+      "command": "python",
+      "args": ["-m", "threedael.mcp_server"],
+      "cwd": "C:\\Users\\simon\\Downloads\\3dael_me"
+    }
+  }
+}</pre>
+<p>Use your own clone path. On macOS or Linux, keep the same arguments and use that machine’s path.</p>
+<h3>Tools the server exposes</h3>
+<ul>
+  <li><code>find_terms</code> — same search as <code>3dael terms</code>. Arguments: <code>query</code>, optional <code>limit</code>.</li>
+  <li><code>read_term</code> — one id, such as <code>spatial_coherence.floating_geometry</code>.</li>
+  <li><code>validate_spec</code> — pass the specification as a JSON string.</li>
+  <li><code>validate_judge_record</code> — pass the judge record as a JSON string.</li>
+  <li><code>check_door</code> — pass both JSON strings. Returns <code>{"ok": true, "verdict": "INCONCLUSIVE"}</code> or a list of errors.</li>
+</ul>
+<p>An agent should call <code>find_terms</code> before it invents an id, then <code>validate_spec</code> before it asks anyone to judge, then <code>check_door</code> after the evidence exists.</p>
+
+<div class="callout warn">
+  <strong class="kicker">One folder</strong>
+  The server and the command read <code>specifications/artifact.schema.json</code>, <code>judge.schema.json</code>, and <code>glossary.json</code> from the clone next to the <code>threedael</code> package. If you move only the package, those files have to move with it.
+</div>
+
+<h2>4. A short session</h2>
+<pre>3dael terms "floating"
+3dael term spatial_coherence.floating_geometry
+3dael check examples/damaged-helmet.json examples/damaged-helmet.judge.json</pre>
+<p>The first command finds the id. The second shows the gloss. The third applies the door rule and prints <code>ok INCONCLUSIVE</code>, because that sample was not rendered.</p>
+
+<footer>
+  <p>Package <code>threedael</code> 0.2.1. Command entry <code>3dael</code>. Server module <code>threedael.mcp_server</code>. MCP Python SDK 1.x (<code>mcp&gt;=1.9,&lt;2</code>), FastMCP, stdio. How a person writes a specification is in <a href="3dael-practitioner-guide.html">the practitioner guide</a>.</p>
+</footer>
+</main>
+</body>
+</html>
