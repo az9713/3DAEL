@@ -2,6 +2,7 @@ harness/.cache/
 /evidence/
 trials/
 __pycache__/
+*.egg-info/
 3DAEL review*.html
 verification/.venv/
 verification/node_modules/
