@@ -1,10 +1,10 @@
 # 3DAEL verification suite
 
-The live [lab.html](https://github.com/az9713/3dael/blob/main/lab.html) and `lab.candidate.html` are the same v0.2.1 file. `lab.original.html` remains the pinned upstream blob `3a6e058f92a2c85e08354b6d5f3c9d31ba90cba5`. `tools/build_candidate.py` refuses any other upstream lab. The suite lives in this repository under `verification/`.
+The live [lab.html](https://github.com/az9713/3DAEL/blob/main/lab.html) and `lab.candidate.html` are the same v0.2.1 file. `lab.original.html` remains the pinned upstream blob `3a6e058f92a2c85e08354b6d5f3c9d31ba90cba5`. `tools/build_candidate.py` refuses any other upstream lab. The suite lives in this repository under `verification/`.
 
 ## Project links
 
-- [Original 3DAEL repository](https://github.com/az9713/3dael) · [Live vocabulary handbook](https://az9713.github.io/3dael/)
+- [Original 3DAEL repository](https://github.com/az9713/3DAEL) · [Live vocabulary handbook](https://az9713.github.io/3DAEL/)
 - [Verification report source](index.html) · [Intended GitHub Pages URL](https://az9713.github.io/3DAEL-verification-harness/) (deployment not verified)
 - [Recorded results](RESULTS.md) · [Evidence index](evidence/index.html) · [Publication status](publication-status.html)
 - [CI workflow](../.github/workflows/3dael-verification.yml)
@@ -87,4 +87,4 @@ Copy the bundle to `verification/` in a local clone, then place `.github/workflo
 
 ## Publication status
 
-This folder is the lab regression suite for [3DAEL](https://github.com/az9713/3dael). The report is `index.html`. The original full local release contains binary screenshots and the archive; this folder does not contain those binary assets or all original raw evidence. The runnable suite is published, and selected original evidence is available. See the publication report for actual test limitations.
+This folder is the lab regression suite for [3DAEL](https://github.com/az9713/3DAEL). The report is `index.html`. The original full local release contains binary screenshots and the archive; this folder does not contain those binary assets or all original raw evidence. The runnable suite is published, and selected original evidence is available. See the publication report for actual test limitations.
