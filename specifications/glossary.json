@@ -1,0 +1,2122 @@
+{
+  "version": "0.2.1",
+  "entries": [
+    {
+      "id": "geometry.silhouette",
+      "dimension": "geometry",
+      "term": "Silhouette",
+      "gloss": "recognizable outline",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.proportional_accuracy",
+      "dimension": "geometry",
+      "term": "Proportional accuracy",
+      "gloss": "correct relative dimensions",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.geometric_fidelity",
+      "dimension": "geometry",
+      "term": "Geometric fidelity",
+      "gloss": "faithfulness to reference form",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.mesh_topology",
+      "dimension": "geometry",
+      "term": "Mesh topology",
+      "gloss": "connectivity of vertices, edges and faces",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.surface_continuity",
+      "dimension": "geometry",
+      "term": "Surface continuity",
+      "gloss": "smooth joins",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.curvature",
+      "dimension": "geometry",
+      "term": "Curvature",
+      "gloss": "variation of surface orientation",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.tessellation",
+      "dimension": "geometry",
+      "term": "Tessellation",
+      "gloss": "polygonal subdivision",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.geometric_complexity",
+      "dimension": "geometry",
+      "term": "Geometric complexity",
+      "gloss": "detail density",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.bevel",
+      "dimension": "geometry",
+      "term": "Bevel",
+      "gloss": "rounded or chamfered edge",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.hard_surface_modeling",
+      "dimension": "geometry",
+      "term": "Hard-surface modeling",
+      "gloss": "manufactured forms",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.organic_modeling",
+      "dimension": "geometry",
+      "term": "Organic modeling",
+      "gloss": "natural forms",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.normals",
+      "dimension": "geometry",
+      "term": "Normals",
+      "gloss": "surface orientation used in shading",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.lod",
+      "dimension": "geometry",
+      "term": "LOD",
+      "gloss": "distance-dependent detail",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.watertightness",
+      "dimension": "geometry",
+      "term": "Watertightness",
+      "gloss": "closed mesh without holes",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.manifoldness",
+      "dimension": "geometry",
+      "term": "Manifoldness",
+      "gloss": "locally valid surface connectivity",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.uv_mapping",
+      "dimension": "geometry",
+      "term": "UV mapping",
+      "gloss": "surface-to-texture coordinates",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.z_fighting",
+      "dimension": "geometry",
+      "term": "Z-fighting",
+      "gloss": "competing depth values",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.clipping",
+      "dimension": "geometry",
+      "term": "Clipping",
+      "gloss": "unwanted truncation",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.self_intersection",
+      "dimension": "geometry",
+      "term": "Self-intersection",
+      "gloss": "geometry crossing itself",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.faceting",
+      "dimension": "geometry",
+      "term": "Faceting",
+      "gloss": "visible polygon boundaries",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "geometry.degenerate_triangles",
+      "dimension": "geometry",
+      "term": "Degenerate triangles",
+      "gloss": "zero-area or near-zero-area faces",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.pbr",
+      "dimension": "materials",
+      "term": "PBR",
+      "gloss": "physically based rendering",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.albedo_base_color",
+      "dimension": "materials",
+      "term": "Albedo/base color",
+      "gloss": "underlying surface color",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.roughness",
+      "dimension": "materials",
+      "term": "Roughness",
+      "gloss": "spread of specular reflection",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.metalness",
+      "dimension": "materials",
+      "term": "Metalness",
+      "gloss": "metallic versus dielectric response",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.specular",
+      "dimension": "materials",
+      "term": "Specular",
+      "gloss": "mirror-direction reflection component",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.clearcoat",
+      "dimension": "materials",
+      "term": "Clearcoat",
+      "gloss": "secondary reflective layer",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.anisotropy",
+      "dimension": "materials",
+      "term": "Anisotropy",
+      "gloss": "directional reflectance",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.transmission",
+      "dimension": "materials",
+      "term": "Transmission",
+      "gloss": "light passing through material",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.refraction",
+      "dimension": "materials",
+      "term": "Refraction",
+      "gloss": "bending of transmitted light",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.ior",
+      "dimension": "materials",
+      "term": "IOR",
+      "gloss": "refractive index",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.subsurface_scattering",
+      "dimension": "materials",
+      "term": "Subsurface scattering",
+      "gloss": "transport beneath surface",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.emission",
+      "dimension": "materials",
+      "term": "Emission",
+      "gloss": "self-luminous contribution",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.normal_mapping",
+      "dimension": "materials",
+      "term": "Normal mapping",
+      "gloss": "perturbed shading normals",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.displacement",
+      "dimension": "materials",
+      "term": "Displacement",
+      "gloss": "geometric surface offset",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.texture_fidelity",
+      "dimension": "materials",
+      "term": "Texture fidelity",
+      "gloss": "appropriate detail and resolution",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.texel_density",
+      "dimension": "materials",
+      "term": "Texel density",
+      "gloss": "texture pixels per surface unit",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.uv_seams",
+      "dimension": "materials",
+      "term": "UV seams",
+      "gloss": "texture discontinuities at chart boundaries",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.material_separation",
+      "dimension": "materials",
+      "term": "Material separation",
+      "gloss": "distinguishable surface types",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.fresnel_reflectance",
+      "dimension": "materials",
+      "term": "Fresnel reflectance",
+      "gloss": "angle-dependent reflection",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.brdf",
+      "dimension": "materials",
+      "term": "BRDF",
+      "gloss": "directional reflection distribution",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "materials.texture_tiling",
+      "dimension": "materials",
+      "term": "Texture tiling",
+      "gloss": "repeated texture pattern",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.key_light",
+      "dimension": "lighting",
+      "term": "Key light",
+      "gloss": "primary illumination",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.fill_light",
+      "dimension": "lighting",
+      "term": "Fill light",
+      "gloss": "shadow contrast reduction",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.rim_light",
+      "dimension": "lighting",
+      "term": "Rim light",
+      "gloss": "edge separation",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.three_point_lighting",
+      "dimension": "lighting",
+      "term": "Three-point lighting",
+      "gloss": "key, fill and backlight",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.ambient_light",
+      "dimension": "lighting",
+      "term": "Ambient light",
+      "gloss": "approximate background illumination",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.directional_light",
+      "dimension": "lighting",
+      "term": "Directional light",
+      "gloss": "parallel rays",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.hdri",
+      "dimension": "lighting",
+      "term": "HDRI",
+      "gloss": "high-dynamic-range environment image",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.global_illumination",
+      "dimension": "lighting",
+      "term": "Global illumination",
+      "gloss": "direct and indirect light transport",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.ambient_occlusion",
+      "dimension": "lighting",
+      "term": "Ambient occlusion",
+      "gloss": "approximate local ambient blockage",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.contact_shadows",
+      "dimension": "lighting",
+      "term": "Contact shadows",
+      "gloss": "grounding at contact points",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.penumbra",
+      "dimension": "lighting",
+      "term": "Penumbra",
+      "gloss": "partially shadowed region",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.volumetric_scattering",
+      "dimension": "lighting",
+      "term": "Volumetric scattering",
+      "gloss": "light interacting with participating media",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.tone_mapping",
+      "dimension": "lighting",
+      "term": "Tone mapping",
+      "gloss": "HDR-to-display mapping",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.exposure",
+      "dimension": "lighting",
+      "term": "Exposure",
+      "gloss": "brightness scaling",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.bloom",
+      "dimension": "lighting",
+      "term": "Bloom",
+      "gloss": "glow from bright regions",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.color_grading",
+      "dimension": "lighting",
+      "term": "Color grading",
+      "gloss": "tonal and chromatic adjustment",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.dynamic_range",
+      "dimension": "lighting",
+      "term": "Dynamic range",
+      "gloss": "span of intensities",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.shadow_acne",
+      "dimension": "lighting",
+      "term": "Shadow acne",
+      "gloss": "false self-shadowing",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.peter_panning",
+      "dimension": "lighting",
+      "term": "Peter panning",
+      "gloss": "detached shadows",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.light_bleeding",
+      "dimension": "lighting",
+      "term": "Light bleeding",
+      "gloss": "illumination leaking through barriers",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.highlight_clipping",
+      "dimension": "lighting",
+      "term": "Highlight clipping",
+      "gloss": "lost bright detail",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "lighting.crushed_blacks",
+      "dimension": "lighting",
+      "term": "Crushed blacks",
+      "gloss": "lost dark detail",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.framing",
+      "dimension": "composition",
+      "term": "Framing",
+      "gloss": "placement in viewport",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.fov",
+      "dimension": "composition",
+      "term": "FOV",
+      "gloss": "angular camera extent",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.perspective",
+      "dimension": "composition",
+      "term": "Perspective",
+      "gloss": "distance-dependent apparent scale",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.orthographic_projection",
+      "dimension": "composition",
+      "term": "Orthographic projection",
+      "gloss": "depth-independent scale",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.isometric_view",
+      "dimension": "composition",
+      "term": "Isometric view",
+      "gloss": "equal-axis foreshortening",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.establishing_shot",
+      "dimension": "composition",
+      "term": "Establishing shot",
+      "gloss": "contextual wide view",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.hero_shot",
+      "dimension": "composition",
+      "term": "Hero shot",
+      "gloss": "subject-centric presentation",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.three_quarter_view",
+      "dimension": "composition",
+      "term": "Three-quarter view",
+      "gloss": "oblique multi-face view",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.focal_point",
+      "dimension": "composition",
+      "term": "Focal point",
+      "gloss": "main attention target",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.visual_hierarchy",
+      "dimension": "composition",
+      "term": "Visual hierarchy",
+      "gloss": "ordering of salience",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.negative_space",
+      "dimension": "composition",
+      "term": "Negative space",
+      "gloss": "intentional empty area",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.depth_cues",
+      "dimension": "composition",
+      "term": "Depth cues",
+      "gloss": "overlap, perspective and shading",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.depth_of_field",
+      "dimension": "composition",
+      "term": "Depth of field",
+      "gloss": "sharp distance range",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.occlusion",
+      "dimension": "composition",
+      "term": "Occlusion",
+      "gloss": "blocked visibility",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.visual_clutter",
+      "dimension": "composition",
+      "term": "Visual clutter",
+      "gloss": "competing elements",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.orbit",
+      "dimension": "composition",
+      "term": "Orbit",
+      "gloss": "rotation around target",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.dolly",
+      "dimension": "composition",
+      "term": "Dolly",
+      "gloss": "camera translation toward subject",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.pan",
+      "dimension": "composition",
+      "term": "Pan",
+      "gloss": "camera rotation or lateral navigation depending on context",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.parallax",
+      "dimension": "composition",
+      "term": "Parallax",
+      "gloss": "relative motion with depth",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.leading_lines",
+      "dimension": "composition",
+      "term": "Leading lines",
+      "gloss": "compositional guides",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.viewport_occupancy",
+      "dimension": "composition",
+      "term": "Viewport occupancy",
+      "gloss": "projected subject coverage",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "composition.camera_clipping_planes",
+      "dimension": "composition",
+      "term": "Camera clipping planes",
+      "gloss": "near/far visibility bounds",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.art_direction",
+      "dimension": "art_direction",
+      "term": "Art direction",
+      "gloss": "unified aesthetic intent",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.visual_language",
+      "dimension": "art_direction",
+      "term": "Visual language",
+      "gloss": "recurring visual conventions",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.stylistic_consistency",
+      "dimension": "art_direction",
+      "term": "Stylistic consistency",
+      "gloss": "coherent treatment",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.shape_language",
+      "dimension": "art_direction",
+      "term": "Shape language",
+      "gloss": "characteristic forms",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.palette",
+      "dimension": "art_direction",
+      "term": "Palette",
+      "gloss": "selected colors",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.chromatic_harmony",
+      "dimension": "art_direction",
+      "term": "Chromatic harmony",
+      "gloss": "color relationships",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.value_structure",
+      "dimension": "art_direction",
+      "term": "Value structure",
+      "gloss": "organization of light and dark",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.saturation",
+      "dimension": "art_direction",
+      "term": "Saturation",
+      "gloss": "color intensity",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.design_motif",
+      "dimension": "art_direction",
+      "term": "Design motif",
+      "gloss": "repeated element",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.environmental_storytelling",
+      "dimension": "art_direction",
+      "term": "Environmental storytelling",
+      "gloss": "narrative through surroundings",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.atmospheric_perspective",
+      "dimension": "art_direction",
+      "term": "Atmospheric perspective",
+      "gloss": "distance-related contrast and color change",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.diegetic_interface",
+      "dimension": "art_direction",
+      "term": "Diegetic interface",
+      "gloss": "in-world UI",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.aesthetic_dissonance",
+      "dimension": "art_direction",
+      "term": "Aesthetic dissonance",
+      "gloss": "incompatible treatments",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.visual_noise",
+      "dimension": "art_direction",
+      "term": "Visual noise",
+      "gloss": "competing details",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.production_polish",
+      "dimension": "art_direction",
+      "term": "Production polish",
+      "gloss": "consistent refinement",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.photorealism",
+      "dimension": "art_direction",
+      "term": "Photorealism",
+      "gloss": "photographic appearance",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.low_poly",
+      "dimension": "art_direction",
+      "term": "Low-poly",
+      "gloss": "intentionally simplified polygonal style",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.stylization",
+      "dimension": "art_direction",
+      "term": "Stylization",
+      "gloss": "deliberate abstraction",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.artistic_restraint",
+      "dimension": "art_direction",
+      "term": "Artistic restraint",
+      "gloss": "purposeful limitation",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.typography",
+      "dimension": "art_direction",
+      "term": "Typography",
+      "gloss": "text appearance and hierarchy",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "art_direction.design_system_consistency",
+      "dimension": "art_direction",
+      "term": "Design-system consistency",
+      "gloss": "recurring UI rules",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.scene_completeness",
+      "dimension": "spatial_coherence",
+      "term": "Scene completeness",
+      "gloss": "inclusion of requested elements",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.contextual_completeness",
+      "dimension": "spatial_coherence",
+      "term": "Contextual completeness",
+      "gloss": "relevant surroundings",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.spatial_relationships",
+      "dimension": "spatial_coherence",
+      "term": "Spatial relationships",
+      "gloss": "relative placement",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.scale_consistency",
+      "dimension": "spatial_coherence",
+      "term": "Scale consistency",
+      "gloss": "shared dimensional conventions",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.world_coordinates",
+      "dimension": "spatial_coherence",
+      "term": "World coordinates",
+      "gloss": "global reference frame",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.local_coordinates",
+      "dimension": "spatial_coherence",
+      "term": "Local coordinates",
+      "gloss": "object-relative frame",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.transform_hierarchy",
+      "dimension": "spatial_coherence",
+      "term": "Transform hierarchy",
+      "gloss": "parent-child transforms",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.pivot",
+      "dimension": "spatial_coherence",
+      "term": "Pivot",
+      "gloss": "transformation origin",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.grounding",
+      "dimension": "spatial_coherence",
+      "term": "Grounding",
+      "gloss": "credible support/contact",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.floating_geometry",
+      "dimension": "spatial_coherence",
+      "term": "Floating geometry",
+      "gloss": "unsupported object",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.penetration",
+      "dimension": "spatial_coherence",
+      "term": "Penetration",
+      "gloss": "unintended overlap",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.spatial_legibility",
+      "dimension": "spatial_coherence",
+      "term": "Spatial legibility",
+      "gloss": "understandable arrangement",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.scene_graph",
+      "dimension": "spatial_coherence",
+      "term": "Scene graph",
+      "gloss": "hierarchy of scene objects",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.layout",
+      "dimension": "spatial_coherence",
+      "term": "Layout",
+      "gloss": "arrangement of elements",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.landmark",
+      "dimension": "spatial_coherence",
+      "term": "Landmark",
+      "gloss": "recognizable orientation cue",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.wayfinding",
+      "dimension": "spatial_coherence",
+      "term": "Wayfinding",
+      "gloss": "navigation through space",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.continuity",
+      "dimension": "spatial_coherence",
+      "term": "Continuity",
+      "gloss": "consistent spatial relationships across views",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.collision_volume",
+      "dimension": "spatial_coherence",
+      "term": "Collision volume",
+      "gloss": "geometric interaction proxy",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.clearance",
+      "dimension": "spatial_coherence",
+      "term": "Clearance",
+      "gloss": "space between components",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "spatial_coherence.alignment",
+      "dimension": "spatial_coherence",
+      "term": "Alignment",
+      "gloss": "consistent axes or boundaries",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.motion_fidelity",
+      "dimension": "animation",
+      "term": "Motion fidelity",
+      "gloss": "faithfulness of motion",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.temporal_coherence",
+      "dimension": "animation",
+      "term": "Temporal coherence",
+      "gloss": "consistency across frames",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.kinematic_accuracy",
+      "dimension": "animation",
+      "term": "Kinematic accuracy",
+      "gloss": "correct motion constraints",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.easing",
+      "dimension": "animation",
+      "term": "Easing",
+      "gloss": "acceleration/deceleration shaping",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.interpolation",
+      "dimension": "animation",
+      "term": "Interpolation",
+      "gloss": "intermediate state calculation",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.anticipation",
+      "dimension": "animation",
+      "term": "Anticipation",
+      "gloss": "preparatory motion",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.follow_through",
+      "dimension": "animation",
+      "term": "Follow-through",
+      "gloss": "continuation after primary motion",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.secondary_motion",
+      "dimension": "animation",
+      "term": "Secondary motion",
+      "gloss": "supporting movement",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.motion_blending",
+      "dimension": "animation",
+      "term": "Motion blending",
+      "gloss": "transitions between clips",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.foot_locking",
+      "dimension": "animation",
+      "term": "Foot locking",
+      "gloss": "fixed planted foot",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.ground_contact",
+      "dimension": "animation",
+      "term": "Ground contact",
+      "gloss": "correct support interaction",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.foot_sliding",
+      "dimension": "animation",
+      "term": "Foot sliding",
+      "gloss": "unintended planted-foot motion",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.jitter",
+      "dimension": "animation",
+      "term": "Jitter",
+      "gloss": "rapid unwanted fluctuations",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.popping",
+      "dimension": "animation",
+      "term": "Popping",
+      "gloss": "abrupt pose change",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.loop_continuity",
+      "dimension": "animation",
+      "term": "Loop continuity",
+      "gloss": "seamless repeat boundary",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.frame_pacing",
+      "dimension": "animation",
+      "term": "Frame pacing",
+      "gloss": "consistency of frame intervals",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.motion_readability",
+      "dimension": "animation",
+      "term": "Motion readability",
+      "gloss": "interpretable movement",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.rigging",
+      "dimension": "animation",
+      "term": "Rigging",
+      "gloss": "skeletal/control setup",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.skinning",
+      "dimension": "animation",
+      "term": "Skinning",
+      "gloss": "deformation driven by skeleton",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.ik",
+      "dimension": "animation",
+      "term": "IK",
+      "gloss": "end-effector-driven joint solution",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.fk",
+      "dimension": "animation",
+      "term": "FK",
+      "gloss": "joint-driven pose calculation",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.root_motion",
+      "dimension": "animation",
+      "term": "Root motion",
+      "gloss": "movement from animation root",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "animation.retargeting",
+      "dimension": "animation",
+      "term": "Retargeting",
+      "gloss": "transferring motion between rigs",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.physical_plausibility",
+      "dimension": "physical_fidelity",
+      "term": "Physical plausibility",
+      "gloss": "credible behavior",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.physical_accuracy",
+      "dimension": "physical_fidelity",
+      "term": "Physical accuracy",
+      "gloss": "quantitative agreement with laws",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.kinematics",
+      "dimension": "physical_fidelity",
+      "term": "Kinematics",
+      "gloss": "motion without force analysis",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.dynamics",
+      "dimension": "physical_fidelity",
+      "term": "Dynamics",
+      "gloss": "force-driven motion",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.collision_detection",
+      "dimension": "physical_fidelity",
+      "term": "Collision detection",
+      "gloss": "contact identification",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.collision_response",
+      "dimension": "physical_fidelity",
+      "term": "Collision response",
+      "gloss": "reaction to contact",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.rigid_body_dynamics",
+      "dimension": "physical_fidelity",
+      "term": "Rigid-body dynamics",
+      "gloss": "nondeforming body motion",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.constraint_satisfaction",
+      "dimension": "physical_fidelity",
+      "term": "Constraint satisfaction",
+      "gloss": "preservation of relationships",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.conservation_laws",
+      "dimension": "physical_fidelity",
+      "term": "Conservation laws",
+      "gloss": "applicable invariant quantities",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.numerical_stability",
+      "dimension": "physical_fidelity",
+      "term": "Numerical stability",
+      "gloss": "bounded numerical behavior",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.boundary_conditions",
+      "dimension": "physical_fidelity",
+      "term": "Boundary conditions",
+      "gloss": "constraints at boundaries",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.time_step_convergence",
+      "dimension": "physical_fidelity",
+      "term": "Time-step convergence",
+      "gloss": "solution consistency as step decreases",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.parameter_sensitivity",
+      "dimension": "physical_fidelity",
+      "term": "Parameter sensitivity",
+      "gloss": "output response to inputs",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.causal_consistency",
+      "dimension": "physical_fidelity",
+      "term": "Causal consistency",
+      "gloss": "correct cause-effect relationship",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.quantitative_fidelity",
+      "dimension": "physical_fidelity",
+      "term": "Quantitative fidelity",
+      "gloss": "agreement with reference values",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.dimensional_consistency",
+      "dimension": "physical_fidelity",
+      "term": "Dimensional consistency",
+      "gloss": "valid units",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.integrator",
+      "dimension": "physical_fidelity",
+      "term": "Integrator",
+      "gloss": "numerical time evolution method",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.damping",
+      "dimension": "physical_fidelity",
+      "term": "Damping",
+      "gloss": "dissipation mechanism",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.restitution",
+      "dimension": "physical_fidelity",
+      "term": "Restitution",
+      "gloss": "rebound behavior",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.friction",
+      "dimension": "physical_fidelity",
+      "term": "Friction",
+      "gloss": "resistance to relative motion",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.tunneling",
+      "dimension": "physical_fidelity",
+      "term": "Tunneling",
+      "gloss": "missed collision between steps",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.energy_drift",
+      "dimension": "physical_fidelity",
+      "term": "Energy drift",
+      "gloss": "unintended energy change",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "physical_fidelity.validation",
+      "dimension": "physical_fidelity",
+      "term": "Validation",
+      "gloss": "comparison to reference or experiment",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.affordance",
+      "dimension": "interactivity",
+      "term": "Affordance",
+      "gloss": "possible action",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.discoverability",
+      "dimension": "interactivity",
+      "term": "Discoverability",
+      "gloss": "ease of finding functionality",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.signifier",
+      "dimension": "interactivity",
+      "term": "Signifier",
+      "gloss": "cue indicating action",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.feedback",
+      "dimension": "interactivity",
+      "term": "Feedback",
+      "gloss": "perceptible response",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.state_synchronization",
+      "dimension": "interactivity",
+      "term": "State synchronization",
+      "gloss": "consistency of scene and controls",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.interaction_latency",
+      "dimension": "interactivity",
+      "term": "Interaction latency",
+      "gloss": "input-to-response delay",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.input_mapping",
+      "dimension": "interactivity",
+      "term": "Input mapping",
+      "gloss": "association of action with command",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.camera_ergonomics",
+      "dimension": "interactivity",
+      "term": "Camera ergonomics",
+      "gloss": "usability of viewpoint control",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.progressive_disclosure",
+      "dimension": "interactivity",
+      "term": "Progressive disclosure",
+      "gloss": "staged complexity",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.state_persistence",
+      "dimension": "interactivity",
+      "term": "State persistence",
+      "gloss": "retained settings",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.resetability",
+      "dimension": "interactivity",
+      "term": "Resetability",
+      "gloss": "restoration of baseline",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.hit_testing",
+      "dimension": "interactivity",
+      "term": "Hit testing",
+      "gloss": "identifying targeted element",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.picking",
+      "dimension": "interactivity",
+      "term": "Picking",
+      "gloss": "selecting 3D object",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.raycasting",
+      "dimension": "interactivity",
+      "term": "Raycasting",
+      "gloss": "ray-object intersection query",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.hover_state",
+      "dimension": "interactivity",
+      "term": "Hover state",
+      "gloss": "pointer-over indication",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.selection_state",
+      "dimension": "interactivity",
+      "term": "Selection state",
+      "gloss": "active object indication",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.drag_constraint",
+      "dimension": "interactivity",
+      "term": "Drag constraint",
+      "gloss": "permitted movement axes",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.debouncing",
+      "dimension": "interactivity",
+      "term": "Debouncing",
+      "gloss": "suppressing redundant rapid events",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.input_modality",
+      "dimension": "interactivity",
+      "term": "Input modality",
+      "gloss": "mouse, touch or keyboard",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "interactivity.state_transition",
+      "dimension": "interactivity",
+      "term": "State transition",
+      "gloss": "change between defined states",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.hud",
+      "dimension": "ui_ux",
+      "term": "HUD",
+      "gloss": "heads-up display",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.onboarding",
+      "dimension": "ui_ux",
+      "term": "Onboarding",
+      "gloss": "introduction to operation",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.information_architecture",
+      "dimension": "ui_ux",
+      "term": "Information architecture",
+      "gloss": "organization of content",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.visual_hierarchy",
+      "dimension": "ui_ux",
+      "term": "Visual hierarchy",
+      "gloss": "salience ordering",
+      "role": "artifact",
+      "alias_of": "composition.visual_hierarchy"
+    },
+    {
+      "id": "ui_ux.legibility",
+      "dimension": "ui_ux",
+      "term": "Legibility",
+      "gloss": "ease of reading characters",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.readability",
+      "dimension": "ui_ux",
+      "term": "Readability",
+      "gloss": "ease of understanding text",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.contrast",
+      "dimension": "ui_ux",
+      "term": "Contrast",
+      "gloss": "perceptual differentiation",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.responsive_layout",
+      "dimension": "ui_ux",
+      "term": "Responsive layout",
+      "gloss": "adaptation to viewport",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.accessibility",
+      "dimension": "ui_ux",
+      "term": "Accessibility",
+      "gloss": "usable across abilities",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.focus_indicator",
+      "dimension": "ui_ux",
+      "term": "Focus indicator",
+      "gloss": "visible keyboard focus",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.keyboard_navigation",
+      "dimension": "ui_ux",
+      "term": "Keyboard navigation",
+      "gloss": "non-pointer operation",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.touch_target",
+      "dimension": "ui_ux",
+      "term": "Touch target",
+      "gloss": "actionable screen area",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.interaction_friction",
+      "dimension": "ui_ux",
+      "term": "Interaction friction",
+      "gloss": "unnecessary effort",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.error_recovery",
+      "dimension": "ui_ux",
+      "term": "Error recovery",
+      "gloss": "restoration after invalid action",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.empty_state",
+      "dimension": "ui_ux",
+      "term": "Empty state",
+      "gloss": "presentation with no data",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.loading_state",
+      "dimension": "ui_ux",
+      "term": "Loading state",
+      "gloss": "feedback during initialization",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.visual_obstruction",
+      "dimension": "ui_ux",
+      "term": "Visual obstruction",
+      "gloss": "panels blocking subject",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.semantic_annotation",
+      "dimension": "ui_ux",
+      "term": "Semantic annotation",
+      "gloss": "meaningful labels",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.instructional_scaffolding",
+      "dimension": "ui_ux",
+      "term": "Instructional scaffolding",
+      "gloss": "staged guidance",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.cognitive_load",
+      "dimension": "ui_ux",
+      "term": "Cognitive load",
+      "gloss": "mental effort",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.comparative_inspectability",
+      "dimension": "ui_ux",
+      "term": "Comparative inspectability",
+      "gloss": "ease of comparing variants",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "ui_ux.causal_intelligibility",
+      "dimension": "ui_ux",
+      "term": "Causal intelligibility",
+      "gloss": "understandable input-output relationship",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.runtime_integrity",
+      "dimension": "performance",
+      "term": "Runtime integrity",
+      "gloss": "reliable execution",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.fps",
+      "dimension": "performance",
+      "term": "FPS",
+      "gloss": "frames per second",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.frame_time",
+      "dimension": "performance",
+      "term": "Frame time",
+      "gloss": "interval per rendered frame",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.frame_time_variance",
+      "dimension": "performance",
+      "term": "Frame-time variance",
+      "gloss": "uneven rendering intervals",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.p95_p99",
+      "dimension": "performance",
+      "term": "p95/p99",
+      "gloss": "upper-tail percentiles",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.jank",
+      "dimension": "performance",
+      "term": "Jank",
+      "gloss": "visible stuttering",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.draw_call",
+      "dimension": "performance",
+      "term": "Draw call",
+      "gloss": "rendering submission",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.gpu_utilization",
+      "dimension": "performance",
+      "term": "GPU utilization",
+      "gloss": "GPU resource usage",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.fill_rate",
+      "dimension": "performance",
+      "term": "Fill rate",
+      "gloss": "pixel processing throughput",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.overdraw",
+      "dimension": "performance",
+      "term": "Overdraw",
+      "gloss": "repeated pixel rendering",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.instancing",
+      "dimension": "performance",
+      "term": "Instancing",
+      "gloss": "shared geometry for repeated objects",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.frustum_culling",
+      "dimension": "performance",
+      "term": "Frustum culling",
+      "gloss": "skip off-camera objects",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.occlusion_culling",
+      "dimension": "performance",
+      "term": "Occlusion culling",
+      "gloss": "skip hidden objects",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.shader_compilation",
+      "dimension": "performance",
+      "term": "Shader compilation",
+      "gloss": "prepare GPU programs",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.texture_memory",
+      "dimension": "performance",
+      "term": "Texture memory",
+      "gloss": "GPU texture storage",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.memory_leak",
+      "dimension": "performance",
+      "term": "Memory leak",
+      "gloss": "unreleased resource growth",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.graceful_degradation",
+      "dimension": "performance",
+      "term": "Graceful degradation",
+      "gloss": "reduced-quality fallback",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.level_of_detail",
+      "dimension": "performance",
+      "term": "Level of detail",
+      "gloss": "view-dependent complexity",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.batching",
+      "dimension": "performance",
+      "term": "Batching",
+      "gloss": "combine work submissions",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.cpu_bottleneck",
+      "dimension": "performance",
+      "term": "CPU bottleneck",
+      "gloss": "CPU-limited throughput",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.gpu_bottleneck",
+      "dimension": "performance",
+      "term": "GPU bottleneck",
+      "gloss": "GPU-limited throughput",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.resolution_scaling",
+      "dimension": "performance",
+      "term": "Resolution scaling",
+      "gloss": "adjust render pixel count",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.resource_disposal",
+      "dimension": "performance",
+      "term": "Resource disposal",
+      "gloss": "release unused GPU resources",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.cold_start",
+      "dimension": "performance",
+      "term": "Cold start",
+      "gloss": "first-load execution",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "performance.warm_run",
+      "dimension": "performance",
+      "term": "Warm run",
+      "gloss": "execution after initialization",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.requirement_traceability",
+      "dimension": "prompt_adherence",
+      "term": "Requirement traceability",
+      "gloss": "link requirement to evidence",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.functional_completeness",
+      "dimension": "prompt_adherence",
+      "term": "Functional completeness",
+      "gloss": "all required behaviors present",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.scene_coverage",
+      "dimension": "prompt_adherence",
+      "term": "Scene coverage",
+      "gloss": "requested objects present",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.acceptance_criterion",
+      "dimension": "prompt_adherence",
+      "term": "Acceptance criterion",
+      "gloss": "observable pass condition",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.hard_constraint",
+      "dimension": "prompt_adherence",
+      "term": "Hard constraint",
+      "gloss": "mandatory condition",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.soft_preference",
+      "dimension": "prompt_adherence",
+      "term": "Soft preference",
+      "gloss": "tradeable quality goal",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.test_oracle",
+      "dimension": "prompt_adherence",
+      "term": "Test oracle",
+      "gloss": "expected result source",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.evidence",
+      "dimension": "prompt_adherence",
+      "term": "Evidence",
+      "gloss": "screenshot, trace or measurement",
+      "role": "method",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.reproducibility",
+      "dimension": "prompt_adherence",
+      "term": "Reproducibility",
+      "gloss": "repeatable observation",
+      "role": "method",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.regression",
+      "dimension": "prompt_adherence",
+      "term": "Regression",
+      "gloss": "previously working feature breaks",
+      "role": "method",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.severity",
+      "dimension": "prompt_adherence",
+      "term": "Severity",
+      "gloss": "impact of defect",
+      "role": "method",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.confidence",
+      "dimension": "prompt_adherence",
+      "term": "Confidence",
+      "gloss": "uncertainty of finding",
+      "role": "method",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.false_positive",
+      "dimension": "prompt_adherence",
+      "term": "False positive",
+      "gloss": "incorrect defect finding",
+      "role": "method",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.false_negative",
+      "dimension": "prompt_adherence",
+      "term": "False negative",
+      "gloss": "missed defect",
+      "role": "method",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.inconclusive",
+      "dimension": "prompt_adherence",
+      "term": "Inconclusive",
+      "gloss": "insufficient evidence",
+      "role": "method",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.blind_comparison",
+      "dimension": "prompt_adherence",
+      "term": "Blind comparison",
+      "gloss": "identity-hidden evaluation",
+      "role": "method",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.inter_rater_reliability",
+      "dimension": "prompt_adherence",
+      "term": "Inter-rater reliability",
+      "gloss": "judge agreement",
+      "role": "method",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.calibration",
+      "dimension": "prompt_adherence",
+      "term": "Calibration",
+      "gloss": "align scores to anchors",
+      "role": "method",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.metamorphic_testing",
+      "dimension": "prompt_adherence",
+      "term": "Metamorphic testing",
+      "gloss": "check known relationships across inputs",
+      "role": "method",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.adversarial_test",
+      "dimension": "prompt_adherence",
+      "term": "Adversarial test",
+      "gloss": "challenge assumptions",
+      "role": "method",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.specification_ambiguity",
+      "dimension": "prompt_adherence",
+      "term": "Specification ambiguity",
+      "gloss": "multiple plausible interpretations",
+      "role": "artifact",
+      "alias_of": null
+    },
+    {
+      "id": "prompt_adherence.scope_creep",
+      "dimension": "prompt_adherence",
+      "term": "Scope creep",
+      "gloss": "unrequested additions",
+      "role": "artifact",
+      "alias_of": null
+    }
+  ],
+  "aliases": [
+    {
+      "id": "ui_ux.visual_hierarchy",
+      "alias_of": "composition.visual_hierarchy"
+    }
+  ],
+  "method_terms": [
+    "prompt_adherence.evidence",
+    "prompt_adherence.reproducibility",
+    "prompt_adherence.regression",
+    "prompt_adherence.severity",
+    "prompt_adherence.confidence",
+    "prompt_adherence.false_positive",
+    "prompt_adherence.false_negative",
+    "prompt_adherence.inconclusive",
+    "prompt_adherence.blind_comparison",
+    "prompt_adherence.inter_rater_reliability",
+    "prompt_adherence.calibration",
+    "prompt_adherence.metamorphic_testing",
+    "prompt_adherence.adversarial_test"
+  ]
+}

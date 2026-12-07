@@ -1,0 +1,48 @@
+{
+  "version": "0.2.1",
+  "artifact": {
+    "name": "Khronos glTF sample DamagedHelmet",
+    "category": "showcase",
+    "source": "https://github.com/KhronosGroup/glTF-Sample-Models/tree/main/2.0/DamagedHelmet",
+    "environment": "Public glTF 2.0 sample. No render was captured for this check on 7 December 2026."
+  },
+  "criteria": [
+    {
+      "id": "REQ-01",
+      "dimension": "prompt_adherence",
+      "term_ids": ["prompt_adherence.requirement_traceability"],
+      "requirement": "The file under test is the public Khronos glTF 2.0 sample named DamagedHelmet, at the cited source.",
+      "test": "Open the cited GitHub URL and confirm the path is 2.0/DamagedHelmet in KhronosGroup/glTF-Sample-Models.",
+      "evidence": ["published_url"],
+      "mandatory": true
+    },
+    {
+      "id": "GEO-01",
+      "dimension": "geometry",
+      "term_ids": ["geometry.watertightness"],
+      "requirement": "In a front view and a side view, the helmet shell does not show a hole that opens into the interior.",
+      "test": "Render the sample with its default camera, then a side view. Inspect the silhouette for a gap into the interior.",
+      "evidence": ["screenshot"],
+      "mandatory": true
+    },
+    {
+      "id": "MAT-01",
+      "dimension": "materials",
+      "term_ids": ["materials.roughness", "materials.metalness"],
+      "requirement": "Bare metal on the helmet reads darker and sharper in reflection than the painted or damaged coat, under the lights shipped with the sample.",
+      "test": "Render once. Compare highlight width on bare metal and on paint. Do not swap the lights.",
+      "evidence": ["screenshot"],
+      "mandatory": true
+    },
+    {
+      "id": "PERF-01",
+      "dimension": "performance",
+      "term_ids": ["performance.frame_time"],
+      "requirement": "Report the 95th percentile frame interval while the helmet orbits for ten seconds after a one-second warmup, and name the machine.",
+      "test": "Record requestAnimationFrame intervals. Do not treat a still screenshot as this measurement.",
+      "evidence": ["numeric_measurement"],
+      "measure": "frame_interval",
+      "mandatory": false
+    }
+  ]
+}

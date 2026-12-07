@@ -1,0 +1,54 @@
+{
+  "version": "0.2.1",
+  "artifact": {
+    "name": "Interactive product viewer",
+    "source": "examples/product-viewer.json"
+  },
+  "criteria": [
+    {
+      "id": "GEO-01",
+      "status": "INCONCLUSIVE",
+      "evidence": [{ "type": "missing", "ref": "No orbit screenshots were captured for this example record." }],
+      "observed_symptom": "Contact regions were not inspected.",
+      "suspected_cause": null,
+      "severity": null,
+      "corrective_action": "Capture an orbit and look at every contact.",
+      "retest": "Repeat GEO-01 from those screenshots.",
+      "confidence": "high"
+    },
+    {
+      "id": "CAM-01",
+      "status": "INCONCLUSIVE",
+      "evidence": [{ "type": "missing", "ref": "No initial-viewport screenshot was captured for this example record." }],
+      "observed_symptom": "The first frame was not captured.",
+      "suspected_cause": null,
+      "severity": null,
+      "corrective_action": "Capture the viewport before input.",
+      "retest": "Repeat CAM-01 from that screenshot.",
+      "confidence": "high"
+    },
+    {
+      "id": "INT-01",
+      "status": "INCONCLUSIVE",
+      "evidence": [{ "type": "missing", "ref": "The material selector was not operated for this example record." }],
+      "observed_symptom": "No control change was observed.",
+      "suspected_cause": null,
+      "severity": null,
+      "corrective_action": "Select each material and compare the render with the control.",
+      "retest": "Repeat INT-01 from that trace.",
+      "confidence": "high"
+    },
+    {
+      "id": "PERF-01",
+      "status": "INCONCLUSIVE",
+      "evidence": [{ "type": "missing", "ref": "No frame-interval log was recorded for this example record." }],
+      "observed_symptom": "No frame intervals were measured.",
+      "suspected_cause": null,
+      "severity": null,
+      "corrective_action": "Record requestAnimationFrame intervals on a named machine.",
+      "retest": "Repeat PERF-01 from that log.",
+      "confidence": "high"
+    }
+  ],
+  "verdict": "INCONCLUSIVE"
+}
