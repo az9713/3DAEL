@@ -42,15 +42,15 @@ Inspired by [Arena's video on evaluating 3D artifacts](https://www.youtube.com/w
 - Treat mandatory requirements as acceptance gates.
 - Enable iterative improvement and judge calibration.
 
-## Current version: v0.2.0 (experimental)
+## Current version: handbook v0.2.0, laboratory v0.2.1 (experimental)
 
-The standalone HTML handbook contains 262 glossary entries, live search, 12 paired generation and verification prompt examples, source timestamps and a structured judge response contract. Open index.html in any modern browser; no dependencies or build step are required.
+The standalone HTML handbook contains 262 glossary entries, live search, 12 paired generation and verification prompt examples, source timestamps and a structured judge response contract. Open index.html in any modern browser; no dependencies or build step are required. The defect laboratory is v0.2.1.
 
 ## Evaluation laboratory
 
 [Open the interactive defect laboratory](https://az9713.github.io/3dael/lab.html).
 
-The lab covers all twelve dimensions using controlled WebGL scenes, randomized A/B examples, orbit and zoom controls, explicit acceptance criteria, trial scoring and JSON export. The performance case is an intentionally shared frame-pacing demonstration, not an independently attributable A/B benchmark. The examples are teaching fixtures, not validated ground truth for general aesthetic quality. Three.js is loaded from a pinned public CDN; no analytics are used.
+The lab is v0.2.1. It covers all twelve dimensions using controlled WebGL scenes, randomized A/B examples, orbit and zoom controls, explicit acceptance criteria, trial scoring and JSON export. The performance case measures A and B one at a time in a single viewport, in a counterbalanced order, and a score for that case waits until the measurement finishes. The layout fits a 390 px-wide screen. The examples are teaching fixtures, not validated ground truth for general aesthetic quality. Three.js is loaded from a pinned public CDN; no analytics are used.
 
 - [Artifact specification schema](specifications/artifact.schema.json): machine-readable criteria, evidence types and mandatory gates.
 - [Example specification](examples/product-viewer.json): product viewer acceptance contract.
