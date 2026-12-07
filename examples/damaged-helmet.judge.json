@@ -1,0 +1,74 @@
+{
+  "version": "0.2.1",
+  "artifact": {
+    "name": "Khronos glTF sample DamagedHelmet",
+    "source": "https://github.com/KhronosGroup/glTF-Sample-Models/tree/main/2.0/DamagedHelmet"
+  },
+  "criteria": [
+    {
+      "id": "REQ-01",
+      "status": "PASS",
+      "evidence": [
+        {
+          "type": "published_url",
+          "ref": "HTTP 200 on 7 December 2026 for https://github.com/KhronosGroup/glTF-Sample-Models/tree/main/2.0/DamagedHelmet"
+        }
+      ],
+      "observed_symptom": "The cited URL opened and names the Khronos glTF sample DamagedHelmet.",
+      "suspected_cause": null,
+      "severity": null,
+      "corrective_action": "None.",
+      "retest": "Open the same URL again.",
+      "confidence": "high"
+    },
+    {
+      "id": "GEO-01",
+      "status": "INCONCLUSIVE",
+      "evidence": [
+        {
+          "type": "missing",
+          "ref": "No front or side screenshot was captured in this session."
+        }
+      ],
+      "observed_symptom": "The helmet was not rendered, so no hole or intact shell was seen.",
+      "suspected_cause": null,
+      "severity": null,
+      "corrective_action": "Render the sample and inspect the silhouette.",
+      "retest": "Repeat GEO-01 with two screenshots.",
+      "confidence": "high"
+    },
+    {
+      "id": "MAT-01",
+      "status": "INCONCLUSIVE",
+      "evidence": [
+        {
+          "type": "missing",
+          "ref": "No render under the sample lights was captured in this session."
+        }
+      ],
+      "observed_symptom": "Highlight width on metal and paint was not observed.",
+      "suspected_cause": null,
+      "severity": null,
+      "corrective_action": "Render once under the asset lights and compare highlights.",
+      "retest": "Repeat MAT-01 from that render.",
+      "confidence": "high"
+    },
+    {
+      "id": "PERF-01",
+      "status": "INCONCLUSIVE",
+      "evidence": [
+        {
+          "type": "missing",
+          "ref": "No frame-interval log was recorded in this session."
+        }
+      ],
+      "observed_symptom": "No frame intervals were measured.",
+      "suspected_cause": null,
+      "severity": null,
+      "corrective_action": "Record requestAnimationFrame intervals on a named machine.",
+      "retest": "Repeat PERF-01 with a numeric log.",
+      "confidence": "high"
+    }
+  ],
+  "verdict": "INCONCLUSIVE"
+}

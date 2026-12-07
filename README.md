@@ -42,9 +42,9 @@ Inspired by [Arena's video on evaluating 3D artifacts](https://www.youtube.com/w
 - Treat mandatory requirements as acceptance gates.
 - Enable iterative improvement and judge calibration.
 
-## Current version: handbook v0.2.0, laboratory v0.2.1 (experimental)
+## Current version: specification 0.2.1, laboratory v0.2.1 (experimental)
 
-The standalone HTML handbook contains 262 glossary entries, live search, 12 paired generation and verification prompt examples, source timestamps and a structured judge response contract. Open index.html in any modern browser; no dependencies or build step are required. The defect laboratory is v0.2.1.
+The standalone HTML handbook contains 262 glossary entries. Each row has a stable id, such as `geometry.silhouette`. Open index.html in any modern browser; no dependencies or build step are required. The defect laboratory is v0.2.1. The specification and the judge record are also 0.2.1. Roadmap numbers such as v0.3 are not these version strings, and they are not the names of the `results/` folders.
 
 ## Evaluation laboratory
 
@@ -52,9 +52,12 @@ The standalone HTML handbook contains 262 glossary entries, live search, 12 pair
 
 The lab is v0.2.1. It covers all twelve dimensions using controlled WebGL scenes, randomized A/B examples, orbit and zoom controls, explicit acceptance criteria, trial scoring and JSON export. The performance case measures A and B one at a time in a single viewport, in a counterbalanced order, and a score for that case waits until the measurement finishes. The layout fits a 390 px-wide screen. The examples are teaching fixtures, not validated ground truth for general aesthetic quality. Three.js is loaded from a pinned public CDN; no analytics are used.
 
-- [Artifact specification schema](specifications/artifact.schema.json): machine-readable criteria, evidence types and mandatory gates.
-- [Example specification](examples/product-viewer.json): product viewer acceptance contract.
-- [Independent verifier instructions](judges/independent-verifier.md): evidence-based verdicts, defect reporting and calibration.
+- [Specification schema, 0.2.1](specifications/artifact.schema.json): criteria must cite a glossary id, and a check id must match its dimension.
+- [Glossary ids](specifications/glossary.json): 262 terms. Method terms are marked. `ui_ux.visual_hierarchy` aliases `composition.visual_hierarchy`.
+- [Judge schema](specifications/judge.schema.json): the only answer sheet.
+- [Example specification](examples/product-viewer.json) and [its judge record](examples/product-viewer.judge.json). The category is `product_viewer`.
+- [DamagedHelmet specification](examples/damaged-helmet.json): a public glTF sample, not the product viewer.
+- [Independent verifier instructions](judges/independent-verifier.md). Check a pair with `python specifications/check_record.py SPEC.json JUDGE.json`.
 
 The browser laboratory requires WebGL and access to the CDN. It was loaded and checked in Chromium on 2026-12-05.
 
