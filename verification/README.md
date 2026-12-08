@@ -1,6 +1,6 @@
 # 3DAEL verification suite
 
-The live [lab.html](https://github.com/az9713/3DAEL/blob/main/lab.html) and `lab.candidate.html` are the same v0.2.1 file. `lab.original.html` remains the pinned upstream blob `3a6e058f92a2c85e08354b6d5f3c9d31ba90cba5`. `tools/build_candidate.py` refuses any other upstream lab. The suite lives in this repository under `verification/`.
+The live [lab](https://az9713.github.io/3DAEL/lab.html) and `lab.candidate.html` are the same v0.2.1 file. `lab.original.html` remains the pinned upstream blob `3a6e058f92a2c85e08354b6d5f3c9d31ba90cba5`. `tools/build_candidate.py` refuses any other upstream lab. The suite lives in this repository under `verification/`.
 
 ## Project links
 
