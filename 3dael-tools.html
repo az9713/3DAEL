@@ -83,7 +83,7 @@
 <pre>3dael validate-spec examples/product-viewer.json
 3dael validate-judge examples/product-viewer.judge.json
 3dael check examples/product-viewer.json examples/product-viewer.judge.json</pre>
-<p>The last line prints <code>ok INCONCLUSIVE</code>. That record has no screenshots. The door stays shut until every mandatory check is PASS. The same commands work on <code>examples/damaged-helmet.json</code> and <code>examples/damaged-helmet.judge.json</code>.</p>
+<p>The last line prints <code>ok INCONCLUSIVE</code>. That record has no screenshots. The door stays shut until every mandatory check is PASS. The same commands work on <code>examples/damaged-helmet.json</code> and <code>examples/damaged-helmet.judge.json</code>. A record of one run is in <a href="3dael-tools-evidence.html">the evidence page</a>.</p>
 <p>The older command still works and calls the same checker:</p>
 <pre>python specifications/check_record.py examples/product-viewer.json examples/product-viewer.judge.json</pre>
 
@@ -96,7 +96,7 @@
     "3dael": {
       "command": "python",
       "args": ["-m", "threedael.mcp_server"],
-      "cwd": "C:\\Users\\simon\\Downloads\\3dael_me"
+      "cwd": "C:\\path\\to\\3DAEL"
     }
   }
 }</pre>
