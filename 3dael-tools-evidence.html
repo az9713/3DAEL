@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3DAEL command line and MCP evidence</title>
+<style>
+  :root {
+    --ink: #f5f5f4;
+    --muted: #a8a29e;
+    --line: #44403c;
+    --paper: #1c1917;
+    --card: #292524;
+    --accent: #93c5fd;
+    --accent-soft: #1e293b;
+    --ok: #86efac;
+    --ok-bg: #14532d;
+  }
+  * { box-sizing: border-box; }
+  html { color-scheme: dark; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.58 "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+  }
+  main { max-width: 920px; margin: 0 auto; padding: 40px 28px 88px; }
+  header.mast { border-bottom: 3px solid var(--accent); padding-bottom: 18px; margin-bottom: 22px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.02em; }
+  h2 { font-size: 1.32rem; line-height: 1.3; margin: 2rem 0 0.5rem; color: var(--accent); }
+  .meta, footer { color: var(--muted); }
+  footer { margin-top: 32px; font-size: 0.9rem; border-top: 1px solid var(--line); padding-top: 12px; }
+  a { color: var(--accent); }
+  p { margin: 0.7rem 0; }
+  .callout { border: 1px solid var(--line); background: var(--card); padding: 14px 16px; margin: 16px 0; }
+  .callout.ok { border-left: 5px solid var(--ok); background: var(--ok-bg); }
+  .callout strong.kicker { display: block; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 4px; }
+  figure { margin: 16px 0 28px; }
+  img { width: 100%; height: auto; border: 1px solid var(--line); background: #0c0a09; }
+  figcaption { color: var(--muted); font-size: 0.92rem; margin-top: 8px; }
+</style>
+</head>
+<body>
+<main>
+<header class="mast">
+  <h1>Evidence that the command line and MCP server run</h1>
+  <p class="meta">7 December 2026, 5:08 PM Pacific. The text in the pictures is the output of those runs. Install steps are in <a href="3dael-tools.html">the tools manual</a>.</p>
+</header>
+
+<div class="callout ok">
+  <strong class="kicker">What passed</strong>
+  The command found <code>composition.framing</code>, accepted the product-viewer specification and judge record, and printed <code>ok INCONCLUSIVE</code> for the product viewer and for DamagedHelmet. The MCP server listed its five tools, returned the same glossary entry, and <code>check_door</code> returned <code>ok: true</code> with verdict <code>INCONCLUSIVE</code>.
+</div>
+
+<h2>Command line</h2>
+<figure>
+  <img src="media/3dael-cli-evidence.png" alt="Command output: composition.framing, ok specification, ok judge record, and ok INCONCLUSIVE twice.">
+  <figcaption>Commands were <code>3dael terms framing</code>, <code>3dael validate-spec</code>, <code>3dael validate-judge</code>, and <code>3dael check</code> on the two shipped examples.</figcaption>
+</figure>
+
+<h2>MCP server</h2>
+<figure>
+  <img src="media/3dael-mcp-evidence.png" alt="MCP client output listing five tools, the Framing glossary entry, and a door verdict of INCONCLUSIVE.">
+  <figcaption>A client started <code>python -m threedael.mcp_server</code>, called <code>find_terms</code>, and called <code>check_door</code> on the product-viewer pair.</figcaption>
+</figure>
+
+<footer>
+  <p>The pictures do not include a machine path. The inconclusive verdict is expected: those example records name missing screenshots, so a mandatory check was not passed.</p>
+</footer>
+</main>
+</body>
+</html>
