@@ -6,6 +6,18 @@
 
 `verification/` is the lab regression suite, moved from `3DAEL-verification-harness`. `harness/` is the mutation study (the 400-trial and 1,200-trial runs). `results/v0.3` and `results/v0.4` are those study runs. The README roadmap uses the same numbers for other milestones.
 
+## Command line and MCP
+
+Specification 0.2.1 is available as a command and as an MCP server. From a clone of this repository:
+
+```
+python -m pip install -e .
+3dael terms framing
+3dael check examples/product-viewer.json examples/product-viewer.judge.json
+```
+
+`3dael terms` finds glossary ids. `3dael check` validates a specification and a judge record, then applies the door rule. An agent uses the same checks through `python -m threedael.mcp_server`. That process speaks on standard input and output. It does not open a port. Set the host's working directory to this clone. Install steps, every command, and an `mcp.json` example are in [the tools manual](https://az9713.github.io/3DAEL/3dael-tools.html).
+
 ## Motivation
 
 AI can generate sophisticated 3D environments, interactive simulations, games and product visualizations. Vague descriptions such as "make it realistic" or "make it beautiful" are difficult to translate into verifiable acceptance criteria. 3DAEL aims to bridge human intent, generation prompts and independent verification using precise domain vocabulary, observable evidence and reproducible tests.
@@ -58,7 +70,7 @@ The lab is v0.2.1. It covers all twelve dimensions using controlled WebGL scenes
 - [Example specification](examples/product-viewer.json) and [its judge record](examples/product-viewer.judge.json). The category is `product_viewer`.
 - [DamagedHelmet specification](examples/damaged-helmet.json): a public glTF sample, not the product viewer.
 - [Independent verifier instructions](judges/independent-verifier.md). Check a pair with `python specifications/check_record.py SPEC.json JUDGE.json`.
-- [Command line and MCP](3dael-tools.html): install `3dael`, look up glossary ids, validate files, and connect the server to an agent.
+- [Command line and MCP manual](3dael-tools.html): install, commands, and how to connect the server.
 
 The browser laboratory requires WebGL and access to the CDN. It was loaded and checked in Chromium on 2026-12-05.
 
