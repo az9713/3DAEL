@@ -4,6 +4,11 @@ Run date: 2026-12-05. Judge: Claude Sonnet through Claude Code (`claude -p --mod
 Raw data: `trials_key.json` (hidden labels), `judgments.jsonl` (1,200 verdict sets), `summary.md` / `summary.json` (tables).
 Trial design and the reasons for 1,200 calls: [docs/trial-design.md](../../docs/trial-design.md).
 
+
+[Scene-aware psychometric analysis — live report](https://az9713.github.io/3DAEL/results/v0.4/psychometrics/report.html) · [Python implementation, tests and numerical results](psychometrics/README.md).
+
+The offline reanalysis compares pooled and scene-aware curves with scene-cluster bootstrap intervals and leave-one-scene-out validation, using the existing 1,200 judgments only.
+
 ## What changed from v0.3
 
 1. **Shadow fix in all 10 scenes.** v0.3 used `shadow.bias = -0.0005` with the default shadow camera (far = 500). The bias was too large for that depth range, so every shadow started about 0.25 units away from its object ("peter-panning"). v0.4 sets `sun.shadow.camera.near = 1` and `far = 25`. Shadows now touch their objects. The v0.3 `floating` and `shadow` numbers came from scenes with detached shadows.

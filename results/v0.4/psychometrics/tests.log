@@ -1,0 +1,23 @@
+test_archived_totals (test_psychometrics.TestPsychometrics.test_archived_totals) ... ok
+test_asymptotic_equality (test_psychometrics.TestPsychometrics.test_asymptotic_equality) ... ok
+test_censored_quantile (test_psychometrics.TestPsychometrics.test_censored_quantile) ... ok
+test_group_split (test_psychometrics.TestPsychometrics.test_group_split) ... ok
+test_monotonic_bounded (test_psychometrics.TestPsychometrics.test_monotonic_bounded) ... ok
+test_raw_loader_and_duplicate (test_psychometrics.TestPsychometrics.test_raw_loader_and_duplicate) ... ok
+test_roughness_likelihood (test_psychometrics.TestPsychometrics.test_roughness_likelihood) ... ok
+test_seed_reproducibility (test_psychometrics.TestPsychometrics.test_seed_reproducibility) ... floating done
+shadow done
+roughness done
+fov done
+floating done
+shadow done
+roughness done
+fov done
+ok
+test_threshold_definition (test_psychometrics.TestPsychometrics.test_threshold_definition) ... ok
+test_zero_ceiling (test_psychometrics.TestPsychometrics.test_zero_ceiling) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.174s
+
+OK

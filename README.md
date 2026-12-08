@@ -114,6 +114,14 @@ Each link opens the live scene (three.js r170 loads from a CDN). The 4 number co
 
 Read across the Shadow column: the judge caught a faded shadow almost only when it was fully gone. 3 of the 15 trials per scene remove the shadow fully, and 7 of the 10 scenes have exactly 3 catches. Read down the Gloss column: the judge caught 68 of 75 gloss defects on the 5 curved subjects and 0 of 75 on the 5 flat-faced subjects.
 
+
+## v0.4 scene-aware psychometric analysis
+
+[Scene-aware psychometric analysis — live report](https://az9713.github.io/3DAEL/results/v0.4/psychometrics/report.html) · [Reproducibility package](results/v0.4/psychometrics/README.md)
+
+Offline reanalysis of all 1,200 archived judgments compares pooled and scene-aware models, scene-cluster bootstrap intervals, and leave-one-scene-out predictive performance. It examines the 68/75 curved-subject versus 0/75 flat-faced gloss detections and the implications for independent verification. No new judge calls were made.
+
+
 ## Roadmap
 
 | Version | Planned milestone |
